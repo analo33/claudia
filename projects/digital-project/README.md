@@ -18,6 +18,9 @@ Búsqueda y lanzamiento de un nuevo proyecto digital que genere ingresos, aprove
 
 | Channel | URL |
 |---|---|
+| Dominio principal (marca personal, sin web aún) | draanalopez.com |
+| Instagram (creado 2026-11-16, separado del perfil personal) | @dra.analopeznavarro |
+| Dominio secundario (comprado 2026-11-16; redirigir a la principal, pendiente) | dranalopez.com |
 
 ## Stack / platform
 

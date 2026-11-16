@@ -10,3 +10,4 @@ One row per day with activity. Written by `wrap-up` and by the session-start con
 | 2026-11-12 | anestreg, digital-project | AnesReg: alprostadil y segunda dosis de antibiótico publicados; lista de 7 newsletters de referencia para el proyecto digital |
 | 2026-11-14 | digital-project, general | Ideas y pieza sobre creatina en mujeres con PubMed; fuente Creatine for Health añadida; revisión científica de newsletter |
 | 2026-11-15 | sedacion-dental, workos | Sedación dental: normativa, listado de fármacos en PDF y prototipo local completo de la app de preanestesia, sin publicar |
+| 2026-11-16 | digital-project | Idea elegida: longevidad para mujeres 45-60 en tres fases; marca Dra. Ana López con dominios e Instagram |
