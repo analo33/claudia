@@ -58,7 +58,7 @@ One line per active project: `slug → what it is`. Kept current by `setup-worko
 
 <!-- projects:start -->
 - anestreg → web apps clínicas: AnesReg, URPA, AnestPlast
-- digital-project → búsqueda de un nuevo negocio digital rentable
+- longevidad → proyecto online de mujeres, fuerza, energía y longevidad (marca Dra. Ana López)
 - sedacion-dental → sedación consciente en clínicas dentales y app de preanestesia
 <!-- projects:end -->
 

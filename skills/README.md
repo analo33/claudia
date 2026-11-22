@@ -35,4 +35,4 @@ Ask the agent: "crea una skill para …". It uses `skill-creator`, applies the c
 <!-- Filled by setup-workos section 10 and whenever the user says "esto lo haremos a menudo". One line each: what, for which project, how often. -->
 
 - Resumen de cambios en el código: leer el historial de AnesReg y URPA y resumir qué cambió y cuándo; anestreg; a demanda y al cerrar sesión.
-- Archivo de longevidad: recoger de Gmail los correos de las membresías de longevidad, extraer las ideas clave por tema (con remitente y fecha) en un archivo de conocimiento que crece, y avisar de novedades y contradicciones; sin proyecto aún (posible material para digital-project); semanal.
+- Archivo de longevidad: recoger de Gmail los correos de las membresías de longevidad, extraer las ideas clave por tema (con remitente y fecha) en un archivo de conocimiento que crece, y avisar de novedades y contradicciones; sin proyecto aún (posible material para longevidad); semanal.

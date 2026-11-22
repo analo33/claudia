@@ -8,7 +8,7 @@
 - Ejercicio privado como anestesista en la Clínica Balaguer.
 - Alquiler de dos pisos: uno por habitaciones en Burjassot y otro de alquiler tradicional en Ruzafa (Valencia). Tiene tres pisos en total; no le gusta gestionar inquilinos.
 - Ningún proyecto digital genera ingresos ahora. Café&Bici (afiliación) le dio mucho dinero en su día, pero ya no está online.
-- Objetivo: encontrar un proyecto digital que genere ingresos (ver `projects/digital-project/`).
+- Objetivo: encontrar un proyecto digital que genere ingresos (ver `projects/longevidad/`).
 
 ## Time and constraints
 
