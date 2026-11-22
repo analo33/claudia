@@ -16,6 +16,13 @@ Cuando una idea se convierte en contenido, se tacha y se apunta dónde está.
 
 ## Longevidad
 
+## Hueso
+
+- [2026-11-22] hueso · serie de reels o carrusel · Los 4 tipos de ejercicio para el hueso: carga, impacto, equilibrio y velocidad de pies (inspirado en la guía de Vonda Wright, con evidencia propia como LIFTMOR).
+- [2026-11-22] hueso · reel · "La mayoría de las fracturas vienen de una caída": entrena el equilibrio 20 segundos al día.
+- [2026-11-22] hueso · newsletter · Menopausia y hueso: qué pasa en los primeros 5-7 años y qué decidir con tu médico (comprobar la cifra del 20 %).
+- [2026-11-22] hueso · calculadora · Proteína por comida (30-40 g): ¿llegas? Candidata para la fase 2.
+
 ## Creatina
 
 - [2026-11-16] creatina · newsletter · ~~La creatina funciona… en hombres. ¿Y en nosotras?~~ → `contenidos/creatina/newsletter-creatina-mujeres.md`
