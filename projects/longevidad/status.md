@@ -16,7 +16,12 @@ Proyecto online de longevidad con base médica para mujeres de 45-60 años: fuer
 2. **Meses 4-6, calculadora gratuita** para captar suscriptoras y añadir la afiliación selectiva (nada de Amazon). Para pasar de fase: 300-500 suscriptoras.
 3. **Meses 7-12, guía o minicurso propio**, con el tema que más pidan las lectoras.
 
-Desde el 2026-11-22 la carpeta se llama `longevidad` y está ordenada para ir guardando material: `ideas.md` (banco de ideas), `contenidos/<tema>/` (fuentes y piezas de cada tema) y `fuentes/` (libros y cursos). Ya hay en `contenidos/creatina/` una newsletter en borrador, el artículo de Attia sobre creatina y depresión y 3 guiones de reel.
+Desde el 2026-11-22 la carpeta se llama `longevidad` y está ordenada para ir guardando material: `ideas.md` (banco de ideas), `contenidos/<tema>/` (fuentes y piezas de cada tema) y `fuentes/` (libros y cursos).
+
+Material guardado:
+
+- `contenidos/creatina/`: la newsletter en borrador, el artículo de Attia sobre creatina y depresión y 3 guiones de reel. También la idea de app de creatina pensada para mujeres, con 8 apps de la competencia (iOS y Android), nombres posibles y una conclusión: antes de programarla, validarla con un reto de 30 días.
+- `contenidos/hueso/`: la guía de hueso de la Dra. Vonda Wright, traducida y con notas críticas.
 
 ## Next steps
 
@@ -28,6 +33,8 @@ Desde el 2026-11-22 la carpeta se llama `longevidad` y está ordenada para ir gu
 - [ ] Redirigir dranalopez.com a draanalopez.com (cuando la web esté montada).
 - [ ] Pasar a `fuentes/` los capítulos del libro de Peter Attia que están en PDF.
 - [ ] Descargar el material adjunto del curso FISSAC "Batería biológica" y pasárselo a Brújula para guardarlo en `fuentes/`.
+- [ ] Decidir si se lanza el reto de 30 días de creatina y fuerza (después de los primeros envíos de la newsletter).
+- [ ] Aparcado: elegir nombre para la app de creatina (favorito: Créatela) y comprobarlo en la OEPM y la EUIPO. Solo si el reto funciona.
 
 ## Active initiatives
 

@@ -29,5 +29,7 @@ Cuando una idea se convierte en contenido, se tacha y se apunta dónde está.
 - [2026-11-22] creatina · reel ×3 · ~~Creatina y depresión: el porqué, el estudio y la letra pequeña~~ → `contenidos/creatina/reels-creatina-depresion.md`
 - [2026-11-22] creatina · reel · El primer estudio de creatina más antidepresivo se hizo solo en mujeres (Lyoo 2012). Enlaza con la serie de mujeres.
 - [2026-11-22] creatina · reel · Dosis y cómo tomarla: monohidrato, 5 g/día, quién debe consultar antes.
+- [2026-11-22] creatina · app · CreaTrack: recordatorio diario de creatina con rachas y ranking entre amigas, sin foto obligatoria (inspirada en Creatime; el nombre ya existe, buscar otro) → `contenidos/creatina/idea-app-creatrack.md` y competencia en `referencias-apps-creatina.md`
+- [2026-11-22] creatina · reto · Reto de 30 días de creatina + fuerza desde la newsletter o Instagram, con registro en grupo o formulario. Sirve para validar la app (si se apuntan ~100 y la mitad terminan, se monta) y para captar suscriptoras → valoración en `contenidos/creatina/idea-app-creatrack.md`
 
 ## Otros
