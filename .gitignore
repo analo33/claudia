@@ -12,3 +12,6 @@ inbox/*
 
 # Vídeo «pasar a la acción»: solo en este Mac
 outputs/video-pasar-a-la-accion/
+
+# Finanzas personales: solo en este Mac, nunca en GitHub (decisión de Ana, 2026-11-25)
+context/finances/

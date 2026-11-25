@@ -35,6 +35,8 @@ Folder names, file names and system instructions are in English. Talk to the use
 | Who the user is, where their income comes from | `context/me.md`, `context/work.md` |
 | Team, who does what | `context/team.md` |
 | Priorities, goals, "what should I do next" | `context/priorities.md`, `context/goals.md`, then every `projects/*/status.md` |
+| Parked ideas (not projects yet) | `context/parked-ideas.md` |
+| Personal finances, investments, bank or broker reports | `context/finances/README.md` (local only, git-ignored) |
 | Work on project X | `projects/X/README.md`, `projects/X/status.md` |
 | Write content for project X | plus `projects/X/voice.md` if present |
 | A decision made earlier in X | `projects/X/decisions.md` |
