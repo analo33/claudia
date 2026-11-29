@@ -10,7 +10,7 @@ Formato de cada archivo: título, autor, fecha, URL o procedencia, fecha en que 
 
 | Archivo | Qué es | Temas |
 |---|---|---|
-| (vacío) | | |
+| `newsletters/` | Base de conocimiento de las 6 newsletters a las que está suscrita Ana: una ficha por fuente, ideas agrupadas por tema en `newsletters/temas/` y resumen semanal en `newsletters/novedades.md`. Se actualiza sola cada lunes (skill `newsletter-archive`). | Todos |
 
 ## Pendiente de guardar aquí
 

@@ -12,6 +12,10 @@ A skill is a reusable procedure the agent follows when a request matches its des
 - `wrap-up`: close a session or log a single note.
 - `skill-creator`: create and improve skills (Anthropic's skill, Apache 2.0; see its `NOTICE`).
 
+## Workspace skills
+
+- `newsletter-archive`: knowledge base from the newsletters the user subscribes to (Gmail → summaries by source and by topic, weekly digest of news and contradictions). Used in longevidad; weekly scheduled task.
+
 ## Skill contract (every skill in this workspace)
 
 A skill is written once and used in every project. It must never contain facts about one project. Instead, every skill starts with these steps:
@@ -35,4 +39,3 @@ Ask the agent: "crea una skill para …". It uses `skill-creator`, applies the c
 <!-- Filled by setup-workos section 10 and whenever the user says "esto lo haremos a menudo". One line each: what, for which project, how often. -->
 
 - Resumen de cambios en el código: leer el historial de AnesReg y URPA y resumir qué cambió y cuándo; anestreg; a demanda y al cerrar sesión.
-- Archivo de longevidad: recoger de Gmail los correos de las membresías de longevidad, extraer las ideas clave por tema (con remitente y fecha) en un archivo de conocimiento que crece, y avisar de novedades y contradicciones; sin proyecto aún (posible material para longevidad); semanal.

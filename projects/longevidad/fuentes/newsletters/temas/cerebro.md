@@ -1,0 +1,67 @@
+# Cerebro y demencia
+
+<!-- Generado por build_topics.py a partir de las fichas de cada fuente. No editar a mano: se rehace en cada actualización. -->
+
+Qué entra: Alzheimer, cognición, vista y oído.
+
+42 ideas. La más reciente, del 2026-11-20.
+
+## 2026
+
+- **2026-11-20 · Longevity Daily** — Una caída se asoció a un 70 % más de demencia, pero los más activos tuvieron menos de la mitad de riesgo, se hubieran caído o no (44.488 mayores de 60). · [Plasma, stem cells, oxygen chambers: worth it?](https://mail.google.com/mail/u/0/#all/1a1f9e8842972cb2)
+- **2026-11-18 · Peter Attia, M.D.** — El cerebro depende de lo que le llega por los sentidos (oído, vista, equilibrio, propiocepción); cuando esa información se degrada con la edad sube el riesgo de demencia. El artículo analiza si la pérdida sensorial es marcador, acelerador o causa, y qué se puede hacer. Coincide con Longevity Daily (2026-11-02): revisar oído y vista. · [Guarding and reinvigorating the senses to protect against dementia](https://mail.google.com/mail/u/0/#all/1a1ee883f7c9501a)
+- **2026-11-13 · Longevity Daily** — Los análisis de sangre de demencia (p-tau217) predijeron más o menos igual que la lista de factores de riesgo clásicos y se dejaron la mitad de los casos. · [The 3 food swaps that matter most](https://mail.google.com/mail/u/0/#all/1a1d5dbe2eacd469)
+- **2026-11-12 · Examine** — En deterioro cognitivo leve, vitamina D + DHA juntos mejoraron la cognición más y de forma más constante que cada uno por separado (un ensayo). · [Top 5 Study Summaries for November 2026](https://mail.google.com/mail/u/0/#all/1a1d0d70c7fdb6b1)
+- **2026-11-09 · Peter Attia, M.D.** — AMA sobre analíticas: ni el panel más completo capta todo el riesgo; un resultado aislado engaña sin la tendencia; algunas pruebas basta hacerlas una vez; una HbA1c «normal» puede ocultar resistencia a la insulina; los marcadores tumorales que se venden para cribado no se diseñaron para eso; una analítica dice más sobre el riesgo de demencia que sobre el de cáncer. · [Understanding lab testing: what blood work can and cannot tell you about your health and disease risk](https://mail.google.com/mail/u/0/#all/1a1c02e809c08c1b)
+- **2026-11-01 · Peter Attia, M.D.** — Encefalopatía traumática crónica (CTE): se ha encontrado en más del 90 % de cerebros donados de exjugadores de la NFL. El artículo analiza qué pueden y no pueden decir esas autopsias y si importa a quien hizo deportes de contacto de joven o tuvo alguna conmoción. · [Who is actually at risk for CTE?](https://mail.google.com/mail/u/0/#all/1a196fb2c72379a4)
+- **2026-10-30 · Longevity Daily** — Menos luz de día se asoció a más demencia: en 87.577 adultos con sensores, más luz diurna se asoció a un 16 % menos de demencia; menos de 42 minutos al día de luz intensa fue señal de alarma (observacional). · [How to run the 12-week test on yourself](https://mail.google.com/mail/u/0/#all/1a18dc75f30e8fef)
+- **2026-10-23 · Longevity Daily** — Las mujeres desarrollan demencia más que los hombres en todo el mundo: 10,6 casos nuevos por 1.000 al año frente a 8,6, ajustado por edad (JAMA Neurology, 22 estudios); aún no se sabe por qué. · [A longevity week on one page](https://mail.google.com/mail/u/0/#all/1a169b8716dc3523)
+- **2026-10-23 · Longevity Daily** — Los usuarios de estatinas tuvieron algo menos de glaucoma (2,3 % frente a 2,6 % a 5 años; observacional). · [A longevity week on one page](https://mail.google.com/mail/u/0/#all/1a169b8716dc3523)
+- **2026-10-16 · Longevity Daily** — El ejercicio en el tiempo libre se asoció a un 24 % menos de demencia, mientras que el trabajo físico duro se asoció a un 20 % más (Lancet Public Health, 74 estudios). · [Does a slice of cake undo a good week?](https://mail.google.com/mail/u/0/#all/1a145ac36e6d1071)
+- **2026-10-11 · Peter Attia, M.D.** — Los inhibidores de la colinesterasa, tratamiento clásico del alzhéimer, mejoran algunos síntomas sin cambiar la evolución; el artículo analiza cuánta función cognitiva preservan de verdad y qué supone eso para el paciente. · [How much do symptomatic treatments for Alzheimer's disease help?](https://mail.google.com/mail/u/0/#all/1a12aa04ff282d81)
+- **2026-09-30 · Peter Attia, M.D.** — Desde 2022, dos anticuerpos (donanemab y lecanemab) que retiran amiloide frenan algo el deterioro del alzhéimer, aunque el efecto es modesto y no curan. Tres grandes farmacéuticas ensayan ahora si pueden retrasar o prevenir la demencia en personas de riesgo. · [The end of Alzheimer's?](https://mail.google.com/mail/u/0/#all/1a0f1fbada7616c7)
+- **2026-09-14 · Peter Attia, M.D.** — Pódcast con el lipidólogo Michael Davidson (fundador de la farmacéutica del obicetrapib, conflicto de interés): tratar el LDL tan pronto y tan en serio como la tensión o el tabaco; el LDL depende mucho de la genética y la dieta tiene límites; ambos están en contra de las estatinas a dosis altas porque casi todo el beneficio llega con dosis bajas. El alzhéimer es una enfermedad de la mediana edad que se manifiesta en la vejez; las estatinas no aumentan su riesgo; APOE4. · [Preventing cardiovascular and Alzheimer's disease: lowering LDL early, APOE4, and promising new therapies](https://mail.google.com/mail/u/0/#all/1a09f93decf2746d)
+- **2026-09-11 · Examine** — Colina y demencia (metaanálisis de cohortes): una ingesta moderada, no alta, se asoció a menos demencia que una baja; lo óptimo coincide con la ingesta adecuada (425 mg/día en mujeres, 550 en hombres). · [Top 5 Study Summaries for September 2026](https://mail.google.com/mail/u/0/#all/1a0916dda7895692)
+- **2026-08-31 · Peter Attia, M.D.** — Pódcast con el especialista Brian Grosberg: la migraña es una enfermedad neurológica (1 de cada 8 personas), con fases antes y después del dolor; afecta tres veces más a mujeres y tiene un fuerte componente familiar y hormonal. El diario de cefaleas es la herramienta más útil; obesidad, mal sueño y abuso de analgésicos aumentan la frecuencia; los fármacos anti-CGRP cambiaron el tratamiento (si falla uno, puede funcionar otro). · [Migraine, cluster headache, and tension headache: symptoms, causes, prevention, and treatment](https://mail.google.com/mail/u/0/#all/1a0577a3fb001806)
+- **2026-07-26 · Peter Attia, M.D.** — El ensayo LATTICE con litio a dosis bajas no mejoró ninguno de sus seis objetivos principales en mayores, pero Attia cree que es pronto para descartar el litio en el alzhéimer (un artículo en Nature apuntaba a otra sal de litio más eficaz en animales). · [Lithium and Alzheimer's disease: what to weave of this LATTICE?](https://mail.google.com/mail/u/0/#all/19f9e154bdccd75d)
+- **2026-07-15 · FISSAC** — Fissac Magazine nº 24, «El cerebro en movimiento»: entrevista a José Luis Trejo (CSIC) sobre neuroplasticidad, estrés, sedentarismo y diálogo músculo-cerebro; avisa de que, a diferencia del músculo, el cerebro puede salir perjudicado con un exceso de ejercicio. · [Ya está disponible El cerebro en movimiento](https://mail.google.com/mail/u/0/#all/19f654a7ef72c8b8)
+- **2026-07-15 · FISSAC** — «Superancianos»: personas de 80 años con memoria propia de 50. · [Ya está disponible El cerebro en movimiento](https://mail.google.com/mail/u/0/#all/19f654a7ef72c8b8)
+
+## 2025
+
+- **2025-10-15 · FISSAC** — Efectos placebo y nocebo: las creencias cambian el dolor, los síntomas digestivos y el efecto de los fármacos. · [Tiempo de Ciencia #52](https://mail.google.com/mail/u/0/#all/199e6a5c1f2dfdb9)
+- **2025-09-07 · FISSAC** — Escuchar música estimula el cerebro a lo largo de toda la vida, también en mayores con deterioro cognitivo (aunque lo de que Mozart te haga más listo es un mito). · [Tiempo de Ciencia #49](https://mail.google.com/mail/u/0/#all/19922f96404cbce8)
+- **2025-06-23 · FISSAC** — La creatina, además de su efecto muscular, acumula pruebas de beneficios para el cerebro; ya es de los suplementos más consumidos por la población general. · [Tiempo de Ciencia #44](https://mail.google.com/mail/u/0/#all/1979c088a6283c2d)
+- **2025-03-30 · FISSAC** — Estudio con participación de Fissac: hacer actividad física durante las clases (por ejemplo, de inglés) mejora la forma física y el aprendizaje de los niños. · [Tiempo de ciencia #38](https://mail.google.com/mail/u/0/#all/195e61128f6c3eea)
+- **2025-02-16 · FISSAC** — Cómo potenciar los efectos de la creatina: funciona en general para la fuerza y también tiene efectos cognitivos, pero la forma y el momento de tomarla modulan parte del efecto. · [Tiempo de ciencia: hidratos de carbono, creatina, genética y más.](https://mail.google.com/mail/u/0/#all/1950dc9657b72906)
+- **2025-02-02 · FISSAC** — Migraña: no tiene cura, pero además de los fármacos nuevos la dieta puede ayudar a reducir los síntomas. · [🧠Tiempo de ciencia: el Everest en venta, hora del café, migraña y dieta](https://mail.google.com/mail/u/0/#all/194c5e3420873c54)
+
+## 2024
+
+- **2024-12-06 · FISSAC** — Los niños que hacen ejercicio rinden mejor cognitivamente. · [🧠Tiempo de ciencia: ejercicio en ayunas, límites metabólicos y ejercicio e inteligencia](https://mail.google.com/mail/u/0/#all/1939b689cb018d38)
+- **2024-10-27 · FISSAC** — La masa muscular protege frente al deterioro cognitivo: buena parte del beneficio de la actividad física sobre el cerebro parece explicarse por el músculo. · [🧠Tiempo de ciencia: fuerza y cerebro, dieta y salud mental, límites del rendimiento](https://mail.google.com/mail/u/0/#all/192cd35ca2b53292)
+- **2024-10-13 · FISSAC** — Cómo cambia el cerebro de la madre durante el embarazo para preparar la maternidad. · [🧠Tiempo de ciencia: kriptonita, entrenamiento de fuerza y cerebro y embarazo,](https://mail.google.com/mail/u/0/#all/19284ad35bea9194)
+- **2024-08-13 · FISSAC** — El entrenamiento de alta intensidad podría ralentizar la progresión del Parkinson como complemento al tratamiento. · [🧠Tiempo de ciencia: frío o calor, Parkinson y glóbulos rojos](https://mail.google.com/mail/u/0/#all/1914aa091cd98f92)
+- **2024-05-12 · FISSAC** — Videojuegos en niños: no todos son perjudiciales; depende del contenido y de las horas. · [🧠Tiempo de ciencia: videojuegos y cerebro, ayuno y síndrome de ovario poliquístico](https://mail.google.com/mail/u/0/#all/18f6bb1026c8a99c)
+
+## 2023
+
+- **2023-10-31 · FISSAC** — La lactancia materna beneficia el desarrollo cerebral del bebé y también la salud de la madre. · [🧠Tiempo de ciencia: cocaína, lactancia materna y camiseta de Fissac](https://mail.google.com/mail/u/0/#all/18b8537dc23dd70c)
+- **2023-10-31 · FISSAC** — Cómo la cocaína secuestra el circuito de recompensa del cerebro. · [🧠Tiempo de ciencia: cocaína, lactancia materna y camiseta de Fissac](https://mail.google.com/mail/u/0/#all/18b8537dc23dd70c)
+- **2023-09-23 · FISSAC** — Leer o tocar un instrumento estimulan el cerebro de forma distinta a ver la televisión. · [🚀Tiempo de ciencia: ya disponible número 18 de Fissac Magazine.](https://mail.google.com/mail/u/0/#all/18ac12b16d2fd7d3)
+- **2023-07-14 · FISSAC** — Siembra vaginal: pasar bacterias de la madre al bebé nacido por cesárea podría compensar su microbiota y su neurodesarrollo. · [🦠 ¿Siembra vaginal? ¿Fármacos para perder peso? ¿120 gramos/hora? ¡Te lo contamos todo!](https://mail.google.com/mail/u/0/#all/189533e1b654d181)
+- **2023-01-22 · FISSAC** — Juan Luis Sánchez (grupo MOVE-IT, Universidad de Cádiz): combinar entrenamiento físico y cognitivo podría frenar el deterioro asociado a la edad. · [El número 16 💣 Ya está aquí](https://mail.google.com/mail/u/0/#all/185d879ec478cda4)
+
+## 2022
+
+- **2022-08-12 · FISSAC** — Los golpes repetidos en la cabeza (boxeo, fútbol americano y también deportes que no se consideran de riesgo) dejan secuelas cerebrales a largo plazo. · [Tenemos nuevos audio-artículos y Whatsapp!](https://mail.google.com/mail/u/0/#all/18290d9c3c0e1000)
+- **2022-07-03 · FISSAC** — Durante el sueño el cerebro se «limpia» de desechos (sistema glinfático). · [La Revolución Femenina Ya está aquí](https://mail.google.com/mail/u/0/#all/181c54cd8ddf8d9b)
+- **2022-06-20 · FISSAC** — Un pequeño grupo de neuronas del hipotálamo provoca los síntomas de «sentirse enfermo» (fiebre, fatiga, inapetencia), que ayudan a recuperarse. · [Tenemos muchas novedades](https://mail.google.com/mail/u/0/#all/1818245552c59590)
+- **2022-03-11 · FISSAC** — Un estudio analiza qué dosis y tipos de ejercicio mejoran más la memoria en personas mayores. · [Lo último de Fissac: Variabilidad de la frecuencia cardiaca y ejercicio para la memoria](https://mail.google.com/mail/u/0/#all/17f7959e9d09775d)
+
+## 2021
+
+- **2021-11-23 · FISSAC** — El cerebro como «director de orquesta» del metabolismo: integra estímulos para mantener el equilibrio con el menor gasto; las palabras pueden modular el dolor. · [Lo último en Fissac+: Cerebro + Medidores de glucosa + Edad relativa](https://mail.google.com/mail/u/0/#all/17d4de5b6eb04442)
+- **2021-09-23 · FISSAC** — Importancia del ejercicio en la infancia para el desarrollo del cerebro. · [Ya disponible el número 10 de la revista](https://mail.google.com/mail/u/0/#all/17c1382bfb126fbb)
+- **2021-06-13 · FISSAC** — Qué pasa en el cerebro al aguantar la respiración (apneístas de más de 5 minutos). · [¡Nuevo webinar y audio-artículo en Fissac!](https://mail.google.com/mail/u/0/#all/17a0619b5efc91db)
+- **2021-01-23 · FISSAC** — Impacto del estrés en la salud (Javier Butragueño) y beneficios de «ejercitar» el cerebro a cualquier edad (Irene Esteban-Cornejo). · [Ya disponible el quinto número de la revista](https://mail.google.com/mail/u/0/#all/1772f551f3eedf53)
