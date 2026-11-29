@@ -16,3 +16,4 @@ Formato de cada archivo: título, autor, fecha, URL o procedencia, fecha en que 
 
 - Capítulos en PDF del libro de Peter Attia (*Outlive*).
 - Material del curso FISSAC "Batería biológica".
+- Notas o material del máster de Borja Método Cronos (longevidad y antiaging, con una parte de longevidad para mujeres), que Ana está haciendo. Fuente principal para los ejes de sarcopenia, nutrición, hueso y hormonas como explicación.

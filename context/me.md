@@ -13,7 +13,7 @@
 - Formación actual en IA: comunidad de IA en sanidad (Juan Mora Delgado), IA aplicada a inmuebles (Ramón Molero), curso de IA de Marcos Vázquez y su hermano. Usa varias aplicaciones de IA para su servicio y su gestión personal.
 - Ha creado con Claude Chat una web app en HTML para su servicio de anestesia: genera el texto de la gráfica de anestesia y del informe de alta de la URPA a partir de botones y desplegables (sin datos de pacientes ni decisiones clínicas). Quiere publicarla con GitHub + Vercel para que sus compañeros usen siempre la última versión. Ha comprado un dominio para ello.
 - Participa activamente en la comunidad de Pau (comunidad.metadigitales.com) y en una comunidad de inversión inmobiliaria.
-- Acaba de apuntarse al máster de Borja sobre longevidad y antiaging; aún no sabe cómo lo usará (para ella, su entorno y quizá un negocio o una audiencia).
+- Está haciendo el máster de Borja sobre longevidad y antiaging, llamado Método Cronos, que incluye longevidad para mujeres. Lo usa como fuente del proyecto `longevidad`, sobre todo para sarcopenia, nutrición, hueso y hormonas (confirmado el 2026-11-29).
 - La gente le pregunta a menudo por nutrición, alimentación, suplementos y deporte.
 - Muy unida a su familia, en especial a su hermana Carla y a sus sobrinos (uno de ellos hace triatlón).
 

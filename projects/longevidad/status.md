@@ -10,7 +10,7 @@ owner: Ana
 
 ## Now
 
-Proyecto online de longevidad con base médica para mujeres de 45-60 años: fuerza, energía y envejecer con autonomía. Objetivo: 300 €/mes en 12 meses con 3-4 h/semana. Plan en tres fases, una detrás de otra:
+Proyecto online de longevidad con base médica para mujeres de 45-60 años: fuerza, energía y envejecer con autonomía. El público está concretado en `audience.md` (propuesta del 2026-11-29): mujeres activas pero sin experiencia en fuerza, que notan que pierden fuerza y energía; no es una cuenta de menopausia ni de hormonas. Ejes por orden: músculo y sarcopenia (el principal), nutrición, hueso y osteopenia, energía y autonomía; las hormonas solo como explicación. Objetivo: 300 €/mes en 12 meses con 3-4 h/semana. Plan en tres fases, una detrás de otra:
 
 1. **Meses 1-3, newsletter + web.** Arranca con la serie de creatina. Un envío cada 2 semanas. Para pasar de fase: 6 envíos y 100 suscriptoras.
 2. **Meses 4-6, calculadora gratuita** para captar suscriptoras y añadir la afiliación selectiva (nada de Amazon). Para pasar de fase: 300-500 suscriptoras.
@@ -20,17 +20,31 @@ Desde el 2026-11-22 la carpeta se llama `longevidad` y está ordenada para ir gu
 
 Material guardado:
 
-- `contenidos/creatina/`: la newsletter en borrador, el artículo de Attia sobre creatina y depresión y 3 guiones de reel. También la idea de app de creatina pensada para mujeres, con 8 apps de la competencia (iOS y Android), nombres posibles y una conclusión: antes de programarla, validarla con un reto de 30 días.
+- `attia-for-women.md`: el marco de Peter Attia contado en femenino en 9 partes (objetivo, lista de los 80, riesgos, ejercicio, nutrición, sueño, emociones, suplementos y revisiones), con una propuesta de orden para los 6 envíos de la fase 1.
+- `competitor-audiences.md`: a quién escribe cada una de las 6 newsletters de referencia, qué temas no coge cada una y el territorio que queda libre (cansancio, equilibrio, creatina, hueso, fuerza desde cero, España y voz propia), y el hueco de público que dejan (mujeres de 45-60, en español, con firma médica, práctico y sin centrarse en hormonas). Sin comprobar aún la competencia en español.
+- `contenidos/creatina/`: la newsletter en borrador, el artículo de Attia sobre creatina y depresión, 3 guiones de reel y 5 estudios de PubMed sobre creatina en mujeres de 40-60 años (`fuente-pubmed-creatina-mujeres-40-60.md`: revisión 2025, metaanálisis 2026, ensayo de hueso a 2 años y dos ensayos en peri y posmenopausia). También la idea de app de creatina pensada para mujeres, con 8 apps de la competencia (iOS y Android), nombres posibles y una conclusión: antes de programarla, validarla con un reto de 30 días. Y el artículo «Creatina sin cuentos» (`articulo-creatina-mitos.md`: 5 bulos, dosis y cómo tomarla), sacado del vídeo de Vonda Wright del 26-11-2026.
+- `contenidos/proteina/`: la ficha del vídeo de Vonda Wright sobre proteína y creatina (26-11-2026), con lo que dice frente a lo que dicen 16 fuentes comprobadas, y el artículo «Tu músculo pasa hambre por la mañana» (`articulo-proteina-desayuno.md`). Postura del proyecto: 1,2-1,6 g de proteína por kilo de peso saludable, unos 25-30 g por comida; el desayuno español (unos 10 g) es el punto débil, y el yogur griego de aquí solo lleva 4,2 g por 100 g (OCU, 2026).
 - `contenidos/hueso/`: la guía de hueso de la Dra. Vonda Wright, traducida y con notas críticas.
+- `contenidos/fuerza/miniarticulos-fuerza-attia.md`: 35 temas de miniartículo para mujeres sacados de la guía premium de fuerza de Attia (29-10-2026). Cada uno lleva el dato, el estudio que hay que comprobar y qué puede hacer la lectora esa semana, y se indica cómo encajan en los 6 primeros envíos. Avisa de lo que choca con la base (proteína, series descendentes) y de que la traducción que pegó Ana es automática y tiene errores.
 - `fuentes/newsletters/`: base de conocimiento con todo lo que han enviado las 6 newsletters de referencia desde la suscripción (315 correos, 1.396 ideas en 22 temas). Antes de escribir sobre un tema, mirar `fuentes/newsletters/temas/<tema>.md`. Se actualiza sola cada lunes a las 9:12 con la tarea programada `newsletter-archive-semanal` (solo si la app de Claude está abierta), y el resumen de cada semana queda en `fuentes/newsletters/novedades.md`.
 
-Matices de la base que afectan a la serie de creatina: en mujeres de 40-77 años que hacían pesas, 0,8 g de proteína por kg dio el mismo músculo que 1,6-2,2 g; la creatina no mejoró la densidad ósea en posmenopáusicas en 2 años; y las gominolas de creatina apenas llevan creatina.
+Lo que la base aporta a los temas del proyecto (detalle y fuentes en `fuentes/newsletters/novedades.md`):
+
+- **Fuerza y hueso en la menopausia:** el hueso necesita cargas altas e impacto, no mancuernas de 1 kg, y levantar peso no obliga a sacrificar el suelo pélvico.
+- **Envejecer con autonomía:** la fragilidad se revierte con ejercicio incluso a edades muy avanzadas; la prueba de la silla (30 segundos) y la velocidad al caminar miden la forma física de forma sencilla, útil para la calculadora de la fase 2.
+- **Proteína:** en mujeres de 40-77 años que hacían pesas, 0,8 g por kg dio el mismo músculo que 1,6-2,2 g; no dar una cifra alta como indiscutible.
+- **Corazón:** la aterosclerosis empieza mucho antes de los 40; la prevención no puede esperar.
+- **Creatina (primera serie):** pruebas en músculo y cerebro, pero no mejoró la densidad ósea en posmenopáusicas en 2 años, y las gominolas apenas llevan creatina.
 
 ## Next steps
 
-- [ ] Revisar y terminar la newsletter de creatina (`contenidos/creatina/newsletter-creatina-mujeres.md`) como primer envío, ajustada con los matices de arriba.
+- [ ] Pasar a Brújula las notas o el material del máster Método Cronos (el de Borja) para guardarlo en `fuentes/` y usarlo en los ejes de sarcopenia, nutrición y hueso.
+- [ ] Leer la ficha de público (`audience.md`) y corregir lo marcado [supuesto]; después, contrastarla con 5 mujeres de tu entorno (tres preguntas, 15 minutos cada una) y apuntar sus frases tal cual.
+- [ ] Revisar y terminar la newsletter de creatina como primer envío. Hay dos versiones: la original (`contenidos/creatina/newsletter-creatina-mujeres.md`) y una reescrita con la skill `pau-style` (`newsletter-creatina-mujeres-estilo-pau.md`), que ya incluye los matices de arriba, el ensayo de hueso de 2 años, la experiencia de Ana con la creatina y la fuerza como mensaje de fondo (recortada a unas 1.280 palabras; todas sus fuentes comprobadas el 2026-11-29). Elegir una.
+- [ ] Revisar los dos artículos sacados del vídeo de Vonda Wright (`contenidos/proteina/articulo-proteina-desayuno.md` y `contenidos/creatina/articulo-creatina-mitos.md`): completar el hueco con tu desayuno real, confirmar la frase sobre tu experiencia con la creatina y decidir si van a la web o como envíos de la newsletter (encajan detrás del envío de creatina).
 - [ ] Revisar los 3 reels de creatina y depresión (`contenidos/creatina/reels-creatina-depresion.md`) y grabar el primero.
-- [ ] Decidir si la newsletter va firmada con su nombre (recomendado) o con un nombre propio.
+- [ ] Elegir los primeros miniartículos de fuerza (`contenidos/fuerza/miniarticulos-fuerza-attia.md`; propuesta: el bote que no se abre, la osteopenia y el «día de glúteo») y comprobar sus datos en los estudios originales.
+- [ ] Decidir si la newsletter va firmada con su nombre (recomendado) o con un nombre propio. En prueba: «Ana» y debajo «Dra. Ana López» (configuración de `pau-style` en `skills/pau-style.md`).
 - [ ] Elegir la herramienta para la newsletter (las fuentes usan Klaviyo, beehiiv, Bento y Flodesk; ver `fuentes/newsletters/novedades.md`).
 - [ ] Leer cada lunes `fuentes/newsletters/novedades.md` y pasar a `ideas.md` las ideas de contenido que interesen.
 - [ ] Configurar la privacidad de Instagram (@dra.analopeznavarro): quitarlo del Centro de cuentas, poner correo y teléfono propios, no subir contactos y desactivar «Sugerir cuenta a otros».

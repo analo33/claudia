@@ -15,6 +15,7 @@ A skill is a reusable procedure the agent follows when a request matches its des
 ## Workspace skills
 
 - `newsletter-archive`: knowledge base from the newsletters the user subscribes to (Gmail → summaries by source and by topic, weekly digest of news and contradictions). Used in longevidad; weekly scheduled task.
+- `pau-style`: write or rewrite newsletters and long posts with Pau Forner's way of transmitting («Una Vida Online»: hook, promise, numbered blocks with 👉 labels, recap, step for today) in the project's own voice.
 
 ## Skill contract (every skill in this workspace)
 

@@ -8,7 +8,7 @@ Proyecto online de longevidad con base médica para mujeres: fuerza, energía y 
 
 ## For whom
 
-Mujeres de 45-60 años (más adelante, quizá adultos de 40-70).
+Mujeres de 45-60 años, activas pero sin experiencia en fuerza, que notan que pierden fuerza y energía y quieren envejecer fuertes y autónomas. No es una cuenta de menopausia ni de hormonas. Ficha completa en `audience.md`.
 
 ## How it makes money
 
@@ -30,6 +30,9 @@ Newsletter + web con afiliación selectiva → calculadora gratuita para captar 
 
 | Dónde | Qué guardar |
 |---|---|
+| `audience.md` | Público objetivo: quién es la lectora, qué le preocupa y qué no es el proyecto. |
+| `attia-for-women.md` | El marco de Peter Attia adaptado a mujeres de 45-60, por partes, con el orden de los 6 primeros envíos. |
+| `competitor-audiences.md` | A quién escriben las newsletters de referencia y qué hueco dejan. |
 | `ideas.md` | Banco de ideas de contenido, material o producto, una línea por idea. |
 | `contenidos/<tema>/` | Todo lo de un tema: fuentes (artículos, estudios) y piezas (newsletters, reels, carruseles). Un tema por carpeta: `creatina`, `fuerza`, `sueño`... |
 | `fuentes/` | Material general que sirve para muchos temas: libros, cursos, membresías. |
