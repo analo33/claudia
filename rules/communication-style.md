@@ -15,6 +15,7 @@
 - Replies in a thread: cita la frase de cada persona y le contesta por separado en una o dos líneas, casi siempre agradeciendo y con un emoji. Usa apodos cariñosos y diminutivos («amigui», «Gemilla»), guarda los secretos con guiño (🤫) y, si algo le interesa, lo investiga y lo comparte con el grupo.
 - Words and patterns I use: "peñazo", "vamos", "a ver", "igual" (con sentido de "quizá"), "sí o sí", "cero patatero", "un huevo de", "mola", "engancha", "no te cortes", "chafón", "me he lanzado a la piscina", "una servidora", "que se me va la pinza", "abrir melón", "(lo típico)", "Vamos, que…", ";)", "brutal", "truño", "de todpe a todpe", "mare meua" (valenciano), abreviaturas de chat ("tp"), letras y puntos alargados ("tocaaaaa", "...................."). Mete anglicismos de broma ("here", "you know it", "mode on", "welcome"), dobles sentidos y juegos de palabras.
 - Words and patterns I never use: (none) No los ha indicado. A partir de las muestras: nada de tono corporativo, solemne ni de manual; evitar frases grandilocuentes y el relleno típico de los textos de IA.
+- Before delivering: todo texto largo en su nombre (newsletters, artículos, posts, guiones) pasa por la skill `humanizer` antes de entregárselo. Para Ana es fundamental que nada suene escrito por IA (decisión del 2026-11-30).
 
 Full samples, word for word: `context/writing-samples/` (index in its README). Before writing anything long in Ana's name, read the samples closest to that piece.
 

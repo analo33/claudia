@@ -2,7 +2,7 @@
 
 - **Búsqueda:** PubMed, 2026-11-29 (Brújula). Términos: creatina + mujeres posmenopáusicas, perimenopausia, mediana edad, cognición.
 - **Qué se ha leído:** solo los resúmenes (abstracts) de PubMed, no el texto completo. Los estudios 1, 2 y 3 tienen texto completo gratis en PubMed Central.
-- **Uso:** fuente para la newsletter de creatina (`newsletter-creatina-mujeres.md`) y para reels o carruseles.
+- **Uso:** fuente para la newsletter de creatina (`newsletter-creatina-primer-envio.md`) y para reels o carruseles.
 
 ## En resumen
 

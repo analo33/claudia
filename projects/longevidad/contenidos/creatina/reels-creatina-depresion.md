@@ -126,5 +126,5 @@ Si tienes enfermedad renal o trastorno bipolar, consúltalo antes. Y si tomas an
 - **Formato:** cara a cámara, con los textos en pantalla grandes y las cifras resaltadas. En el reel 2, un gráfico simple de dos barras (18 → 12 y 18 → 6) funciona muy bien.
 - **Portada:** frase corta y en mayúsculas. Ejemplos: "CREATINA Y CEREBRO", "EL ESTUDIO", "LA LETRA PEQUEÑA".
 - **Fuente en comentarios o en el pie:** Sherpa et al., *Eur Neuropsychopharmacol* 2025. doi:10.1016/j.euroneuro.2024.10.004
-- **Gancho con la serie de mujeres:** el primer estudio de creatina + antidepresivo (Lyoo 2012) se hizo solo en mujeres. Sirve para un reel extra o para enlazar con `newsletter-creatina-mujeres.md`.
+- **Gancho con la serie de mujeres:** el primer estudio de creatina + antidepresivo (Lyoo 2012) se hizo solo en mujeres. Sirve para un reel extra o para enlazar con `newsletter-creatina-primer-envio.md`.
 - **Revisar antes de publicar:** que ninguna frase prometa curar la depresión. Instagram y la normativa publicitaria sanitaria son estrictos con eso.

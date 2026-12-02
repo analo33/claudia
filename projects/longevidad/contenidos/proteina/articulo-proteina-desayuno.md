@@ -1,57 +1,48 @@
 # Tu músculo pasa hambre por la mañana
 
-*Cuánta proteína necesitas a partir de los 45, cómo repartirla y por qué un café con tostada no da para más.*
+*Cuánta proteína necesitas a partir de los 45 y por qué el café con tostada se queda corto.*
 
-- **Estado:** borrador para revisar (2026-11-29). Primero de dos artículos sacados del vídeo de la Dra. Vonda Wright del 26-11-2026 (ficha y comprobaciones en `fuente-vonda-wright-proteina-creatina-video.md`). El segundo es `../creatina/articulo-creatina-mitos.md`.
-- **Formato:** artículo para la web o para un envío de la newsletter, unas 1.350 palabras. Para mandarlo como newsletter se puede pasar por `pau-style`.
+- **Estado:** borrador para revisar (2026-11-29). Pasado por la skill humanizer el 2026-11-30. Primero de dos artículos sacados del vídeo de la Dra. Vonda Wright del 26-11-2026 (ficha y comprobaciones en `fuente-vonda-wright-proteina-creatina-video.md`). El segundo es `../creatina/articulo-creatina-mitos.md`.
+- **Formato:** artículo para la web o para un envío de la newsletter, unas 1.400 palabras. Para mandarlo como newsletter se puede pasar por `pau-style`.
 - **Pendiente de Ana:** completar el hueco [Ana: …] con tu desayuno real (o borrarlo) y repasar las cifras de los desayunos con las etiquetas de lo que compras.
 
 ---
 
 ¿Qué has desayunado hoy?
 
-No, en serio. Piénsalo un momento.
+En serio, piénsalo un momento.
 
 Si eres como casi todas las mujeres que conozco, un café con leche y una tostada con tomate. O dos galletas. O nada, que por la mañana no te entra nada.
 
-Es la primera pregunta que hace la Dra. Vonda Wright, traumatóloga estadounidense especializada en mujeres, a todas sus pacientes. Lo cuenta en un vídeo de esta semana sobre proteína y creatina, y me ha encantado la comparación que usa:
+Es lo primero que pregunta a sus pacientes la Dra. Vonda Wright, una traumatóloga estadounidense especializada en mujeres. Lo cuenta en un vídeo de esta semana sobre proteína y creatina, y me encantó cómo lo explica: construir músculo es como construir una casa. 🏠
 
-Construir músculo es como construir una casa. 🏠
-
-- El **entrenamiento de fuerza** es la orden de obra: «aquí se construye».
-- La **proteína** son los ladrillos.
-- La **creatina** es la batería de las herramientas de la cuadrilla.
-
-Si falta una de las tres, no hay casa.
+El entrenamiento de fuerza es la orden de obra, la que dice «aquí se construye». La proteína son los ladrillos. Y la creatina es la batería de las herramientas de la cuadrilla. Si falta cualquiera de las tres, la casa no se levanta.
 
 Vamos, que si entrenas fuerza y no comes suficiente proteína… estás de obra sin ladrillos. 🧱
 
-Hoy toca hablar de ladrillos. La batería, en el siguiente artículo.
+Hoy toca hablar de ladrillos; la batería, en el siguiente artículo.
 
 ## Qué cambia a partir de los 45
 
 Aquí las hormonas sí pintan algo, así que te lo cuento en un párrafo.
 
-Cuando empiezan a bajar los estrógenos, el cuerpo cambia el reparto. En un estudio que siguió durante años a mujeres estadounidenses (el SWAN), al empezar la transición a la menopausia la grasa se ganaba el doble de rápido y la masa magra empezaba a bajar. Así hasta unos dos años después de la última regla. Luego, se estabilizaba.
+Cuando empiezan a bajar los estrógenos, el cuerpo reparte de otra manera. En un estudio que siguió durante años a mujeres estadounidenses (el SWAN), al empezar la transición a la menopausia la grasa se ganaba el doble de rápido y la masa magra empezaba a bajar. Así hasta unos dos años después de la última regla, y luego se estabilizaba.
 
-Además, con los años el músculo se vuelve más perezoso: necesita más proteína de golpe para darse por aludido. En un análisis de laboratorio, los hombres de unos 71 años necesitaron bastante más proteína por comida (0,4 g por kilo de peso) que los de 22 (0,24 g) para estimular su músculo al máximo.
+Encima, con los años el músculo se vuelve perezoso y necesita más proteína de golpe para darse por aludido. En un análisis de laboratorio, los hombres de unos 71 años necesitaron 0,4 g de proteína por kilo de peso en una comida para estimular su músculo al máximo; a los de 22 les bastaban 0,24.
 
-En hombres, cómo no 🙄. Pero no hay motivo para pensar que a nosotras nos pase lo contrario.
+En hombres, cómo no 🙄. Pero no veo motivo para pensar que a nosotras nos pase lo contrario.
 
 Súmale que, si duermes peor y llegas reventada, entrenas menos. Vonda lo llama la tormenta perfecta. Yo lo llamo tener 49 años. 😅
 
 ## ¿Cuánta? Aquí no estoy de acuerdo con Vonda
 
-Ella recomienda casi 1 g de proteína por cada libra de peso ideal. Pasado a kilos, unos 2 g por kilo al día. Ella apunta a 130 g diarios.
+Ella recomienda casi 1 g de proteína por cada libra de peso ideal, que pasado a kilos son unos 2 g por kilo al día. Ella misma apunta a 130 g diarios.
 
-Es mucho. Y los estudios no dicen que haga falta tanto:
+Me parece mucho, y los estudios no dicen que haga falta tanto. La recomendación oficial para adultos ronda los 0,8 g por kilo, pero eso es un mínimo, no un objetivo. Un grupo internacional de expertos en mayores (el PROT-AGE, con el geriatra español Alfonso Cruz-Jentoft entre ellos) recomienda entre 1 y 1,2 g por kilo a partir de los 65, y 1,2 o más si haces ejercicio.
 
-- La recomendación oficial para adultos ronda los **0,8 g por kilo**. Es un mínimo, no un objetivo.
-- Un grupo internacional de expertos en mayores (PROT-AGE, con el geriatra español Alfonso Cruz-Jentoft entre ellos) pide **1-1,2 g por kilo** a partir de los 65, y **1,2 o más** si haces ejercicio.
-- En un metaanálisis de 49 ensayos con gente que entrenaba fuerza, por encima de **1,6 g por kilo** ya no se ganaba más músculo.
-- Y en un ensayo de 2026 con 108 mujeres de 40 a 77 años que entrenaron fuerza durante 12 semanas, no se vio ninguna diferencia en el músculo entre las que comían 0,8, 1,6 o 2,2 g por kilo. Ojo: era pequeño y corto, y los propios autores avisan de que eso no demuestra que dé igual.
+Para quien entrena fuerza, un metaanálisis de 49 ensayos no encontró más ganancia de músculo por encima de 1,6 g por kilo. Y en un ensayo de 2026 con 108 mujeres de 40 a 77 años que entrenaron fuerza durante 12 semanas, comer 0,8, 1,6 o 2,2 g por kilo no cambió el músculo que ganaron. Era un estudio pequeño y corto, y los propios autores avisan de que eso no demuestra que dé igual.
 
-**Mi cifra para ti: entre 1,2 y 1,6 g por kilo de tu peso saludable.** Si entrenas fuerza, tira hacia arriba.
+Yo te diría que apuntes a **entre 1,2 y 1,6 g por kilo de tu peso saludable**, más cerca de 1,6 si entrenas fuerza.
 
 | Tu peso saludable | Proteína al día |
 |---|---|
@@ -59,69 +50,69 @@ Es mucho. Y los estudios no dicen que haga falta tanto:
 | 65 kg | 78-104 g |
 | 75 kg | 90-120 g |
 
-Lo del peso saludable también lo dice Vonda, y lo comparto: si te sobran kilos, no hagas la cuenta con los de la báscula.
+Lo del peso saludable también lo dice Vonda, y estoy de acuerdo: si te sobran kilos, no hagas la cuenta con los de la báscula.
 
-¿Y pasarse a 2 g por kilo es malo? Si tus riñones están sanos, no: en un metaanálisis de 28 ensayos con 1.358 personas sanas, las dietas altas en proteína no empeoraron la función del riñón. Si tienes una enfermedad renal, la cifra te la pone tu médico. No Instagram.
+¿Y comer 2 g por kilo es malo? Si tus riñones están sanos, no. En un metaanálisis de 28 ensayos con 1.358 personas sanas, las dietas altas en proteína no empeoraron la función del riñón. Si tienes una enfermedad renal, la cifra te la pone tu médico, no Instagram.
 
-No hace falta comer como un culturista. Hace falta dejar de desayunar como un pajarito. 🐦
+Tampoco hace falta comer como un culturista. Con dejar de desayunar como un pajarito ya habríamos ganado mucho. 🐦
 
-## El problema no es el total: es el desayuno (y la cena)
+## Donde fallamos: el desayuno (y la cena)
 
-Aquí Vonda da en el clavo. Propone **30-40 g de proteína en cada comida**, empezando por el desayuno.
+En el reparto, Vonda da en el clavo: propone 30-40 g de proteína en cada comida, empezando por el desayuno.
 
-¿Por qué repartir? Por lo del músculo perezoso: si necesita unos 0,4 g por kilo de golpe, para una mujer de 65 kg son unos 25-30 g por comida.
+¿Por qué repartir? Por lo del músculo perezoso. Si necesita unos 0,4 g por kilo de golpe, una mujer de 65 kg necesita unos 25-30 g por comida.
 
-Siendo sincera: que repartirla así cambie tu músculo a largo plazo está menos probado que el total del día. Pero tiene lógica. Y aquí tenemos un problema muy nuestro: en España lo fuerte nos lo comemos a mediodía.
+Te soy sincera: que repartirla así cambie tu músculo a largo plazo está menos probado que el total del día. Pero tiene lógica, y aquí tenemos un problema muy nuestro, porque en España lo fuerte nos lo comemos a mediodía.
 
-Mira un día típico:
+Mira un día cualquiera:
 
-- **Desayuno:** café con leche y tostada con tomate. Unos 10 g.
-- **Comida:** lentejas y un filete. Sobradas.
-- **Cena:** algo ligerito, una ensalada y un yogur. Unos 5-10 g.
+- Desayuno: café con leche y tostada con tomate. Unos 10 g.
+- Comida: lentejas y un filete. Sobradas.
+- Cena: algo ligerito, una ensalada y un yogur. Unos 5-10 g.
 
 En dos de tus tres comidas, tu músculo se queda mirando. 👀
 
-## Ojo: el yogur griego de Vonda no es el de tu súper
+## Ojo, que el yogur griego de Vonda no es el de tu súper
 
-Vonda desayuna dos veces (dice que es como un hobbit 😂): un yogur griego nada más levantarse y unos huevos con claras antes de salir. Casi 50 g de proteína antes de salir de casa.
+Vonda desayuna dos veces (dice que es como un hobbit 😂): un yogur griego nada más levantarse y unos huevos con claras antes de salir. Sale de casa con casi 50 g de proteína.
 
-Pero su yogur griego es el americano, colado: según sus cifras, 20-25 g de proteína por vaso.
+Pero su yogur griego es el americano, el colado, que según sus cifras lleva 20-25 g de proteína por vaso.
 
-El de tu nevera, seguramente no. La OCU analizó en 2026 doce yogures griegos naturales de supermercados españoles: **4,2 g de proteína por cada 100 g**, y 143 kcal, un 68 % más que un yogur normal, porque llevan nata. Un yogur de 125 g te da unos 5 g de proteína.
+El de tu nevera, seguramente no. La OCU analizó en 2026 doce yogures griegos naturales de supermercados españoles: 4,2 g de proteína por cada 100 g y 143 kcal, un 68 % más que un yogur normal, porque llevan nata. Con un yogur de 125 g te llevas unos 5 g de proteína.
 
 Rico, sí. Ladrillo, poquito.
 
-Si quieres un yogur con proteína de verdad, busca los de tipo **skyr** o los «+proteínas», que suelen rondar los 10 g por cada 100 g. Mira la etiqueta: «Proteínas», por 100 g. Es la línea que importa.
+Si quieres un yogur con proteína de verdad, busca los de tipo skyr o los «+proteínas», que suelen rondar los 10 g por cada 100 g. Míralo en la etiqueta, en la línea de «Proteínas» por 100 g.
 
 ## Tres desayunos españoles de unos 25 g
 
 Sin batidos raros y sin cocinar como en MasterChef:
 
-1. **Tostada con dos huevos revueltos y café con leche.** Huevos, unos 12 g; pan, 4 g; leche, 6 g. Total: unos 22 g.
-2. **Bocadillo pequeño de jamón serrano y café con leche.** 40 g de jamón, unos 12 g; pan, 5 g; leche, 6 g. Total: unos 23 g.
-3. **Skyr con nueces y fruta, y café con leche.** 150 g de skyr, unos 15 g; un puñado de nueces, 4 g; leche, 6 g. Total: unos 25 g.
+1. Tostada con dos huevos revueltos y café con leche. Los huevos ponen unos 12 g, el pan 4 y la leche 6: unos 22 g.
+2. Bocadillo pequeño de jamón serrano y café con leche. Con 40 g de jamón son unos 12 g, más 5 del pan y 6 de la leche: unos 23 g.
+3. Skyr con nueces y fruta, y café con leche. 150 g de skyr dan unos 15 g, un puñado de nueces 4 y la leche 6: unos 25 g.
 
-Son cifras aproximadas: cambian con la marca y con la ración.
+Las cifras son aproximadas y cambian con la marca y la ración.
 
-Para la cena, lo mismo que hace Vonda en la comida y en la cena: una ración de proteína del tamaño de la palma de tu mano. Una pechuga o un filete de pescado así llevan unos 20-30 g. Una tortilla francesa de dos huevos, unos 12 g; con un poco de atún o de queso fresco, ya estás.
+Para la cena, haz lo mismo que Vonda en la comida y la cena: una ración de proteína del tamaño de la palma de tu mano. Una pechuga o un filete de pescado así tienen unos 20-30 g. Una tortilla francesa de dos huevos, unos 12; con un poco de atún o de queso fresco, ya llegas.
 
-¿Batidos de proteína? Ella los usa para sumar 30 g cuando no llega o después de entrenar fuerte. Son comida en polvo, no magia: útiles si no llegas con la comida, prescindibles si llegas.
+¿Batidos de proteína? Ella los usa para sumar 30 g cuando no llega o después de entrenar fuerte. Para mí son comida en polvo: si con la comida llegas, te los puedes ahorrar.
 
 [Ana: aquí, si quieres, tu desayuno de verdad y si has cambiado algo. Dos o tres frases.]
 
 ## Mi opinión de enferma
 
-Me quedo con la pregunta de Vonda (¿qué has desayunado?) y con la casa. Lo de los 2 g por kilo y los 130 g al día, para quien quiera. Los estudios en mujeres como nosotras no lo piden.
+De Vonda me quedo con su pregunta (¿qué has desayunado?) y con lo de la casa. Lo de los 2 g por kilo y los 130 g al día, para quien quiera, porque los estudios en mujeres como nosotras no lo piden.
 
-Lo que me chirría es otra cosa: llevamos toda la vida oyendo que hay que comer menos, y nadie nos cuenta que el músculo también come. Y que a partir de los 45, si no le das ladrillos (ni orden de obra), se cobra la factura.
+Lo que me chirría es otra cosa. Llevamos toda la vida oyendo que hay que comer menos, y nadie nos cuenta que el músculo también come. A partir de los 45, si no le das ladrillos (ni orden de obra), te pasa factura.
 
-**Primero, la fuerza. Después, ladrillos en cada comida.** 💪
+Así que primero la fuerza, y luego ladrillos en cada comida. 💪
 
 ## Tu paso para hoy
 
 Mañana, antes de desayunar, haz la cuenta de lo que vas a comer, con la etiqueta o con las cifras de arriba.
 
-¿No llegas a 20-25 g? Cambia **una sola cosa**: añade dos huevos, cambia el griego por un skyr o ponle atún o jamón a la tostada.
+Si no llegas a 20-25 g, cambia una sola cosa: añade dos huevos, cambia el griego por un skyr o ponle atún o jamón a la tostada.
 
 ¿Y tú qué desayunas? Cuéntamelo, que te leo. 👇
 

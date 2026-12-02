@@ -20,7 +20,7 @@ Folder names, file names and system instructions are in English. Talk to the use
 1. Before touching a project, read `projects/<slug>/README.md` and `projects/<slug>/status.md`. When the state changes, rewrite `status.md` entirely; never append to it.
 2. Do not load `logs/`, `archive/`, `inbox/` or any project other than the one in play, except for the session-start step below or when the user explicitly asks.
 3. When you finish a clear deliverable, append one line to `logs/daily/YYYY-MM-DD.md` (today's date): `- [slug] what was done (result)`. Use `[general]` when no project applies and `[workos]` for maintenance of this system.
-4. Writing voice: use `projects/<slug>/voice.md` if it exists; otherwise section 2 of `rules/communication-style.md`. Content with no project uses section 2 as well.
+4. Writing voice: use `projects/<slug>/voice.md` if it exists; otherwise section 2 of `rules/communication-style.md`. Content with no project uses section 2 as well. Every long text written in the user's name (newsletters, articles, posts, scripts) goes through the `humanizer` skill before delivery (decision 2026-11-30).
 5. Decisions: one project affected → append to `projects/<slug>/decisions.md`. Two or more projects, or how we work → append to `decisions/log.md`. Both are append-only.
 6. Propose before acting on anything irreversible (delete, publish, push, send, pay, change credentials). The list and the draft-or-PR flow live in `rules/operating-rules.md`.
 7. Never read `.env` or any secret file, and never write secrets into tracked files or chat.
