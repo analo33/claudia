@@ -4,10 +4,16 @@
 
 Qué entra: captación, regalos para suscribirse, calculadoras, cursos, comunidades, patrocinios, herramientas de envío, tono.
 
-151 ideas. La más reciente, del 2026-11-25.
+157 ideas. La más reciente, del 2026-11-30.
 
 ## 2026
 
+- **2026-11-30 · Doc Lyss** — Ejecuta la oferta de Cyber Monday anunciada el 24-11 (primer mes de su membresía TLM al 50 %): anuncio previo y correo el día señalado. · [Get 50% off your first month inside TLM](https://mail.google.com/mail/u/0/#all/1a22c05dece23ca7)
+- **2026-11-29 · FISSAC** — Lanzan app propia en iOS (Android en unos días) como nueva forma de consumir su contenido: un paso más en su escalera de producto. · [Clare Minahan, lactato exógeno y una noticia que llevábamos años esperando](https://mail.google.com/mail/u/0/#all/1a22651f9859c412)
+- **2026-11-29 · Peter Attia, M.D.** — Vuelve a pedir a los socios premium que propongan temas, y anuncia que busca médico para su consulta: la newsletter también sirve de escaparate de la clínica. · [How well do aging clocks generalize across populations?](https://mail.google.com/mail/u/0/#all/1a2272e2a7dcf590)
+- **2026-11-27 · Examine** — Artículo útil de verdad metido dentro de la campaña de Black Friday (precios tachados, garantía de 60 días) y un seminario web en directo como gancho: contenido primero, oferta en medio. · [Right supplement — wrong version?](https://mail.google.com/mail/u/0/#all/1a21df33f4be805f)
+- **2026-11-27 · Longevity Daily** — Serie temática de varios correos (pruebas de fuerza el miércoles, comida el viernes, cierre el lunes), infografía de un día de comida reaprovechada de Instagram y biblioteca de pago con 12 días tipo y lista de la compra. · [What does a good day of eating look like?](https://mail.google.com/mail/u/0/#all/1a21df4a590fd12b)
+- **2026-11-27 · Dra. Vonda Wright** — Episodio del pódcast con invitado experto y anuncio de su suplemento para el hueso al pie. · [How to Lose Fat Without Losing Muscle](https://mail.google.com/mail/u/0/#all/1a21da4e896bffb3)
 - **2026-11-25 · Longevity Daily** — Las pruebas caseras con puntos de corte son un formato perfecto para calculadora o test de captación (fase 2 de Ana). · [Can you pass these 4 strength tests?](https://mail.google.com/mail/u/0/#all/1a213a899931bcf6)
 - **2026-11-24 · Doc Lyss** — Anuncia con antelación una oferta de Cyber Monday (primer mes al 50 %) y una subida de precios en enero para quien no esté dentro: técnica de urgencia con fecha. · [Trying to stay active through the holidays?](https://mail.google.com/mail/u/0/#all/1a20d1e7be5561a4)
 - **2026-11-24 · Examine** — Rebajas de Black Friday (más del 20 %) hasta el 30 de noviembre, con lista previa de «madrugadores» que tienen un día de acceso anticipado y sorteo de suscripciones. · [(Examine) Black Friday: Save over 20%](https://mail.google.com/mail/u/0/#all/1a20e8ac5580024a)

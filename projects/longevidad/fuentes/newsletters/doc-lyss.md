@@ -76,3 +76,7 @@ Lyss (Alyssa) es doctora (PhD) en metabolismo del ejercicio y fisiología femeni
 ## 2026-11-24 · Trying to stay active through the holidays?
 [Gmail](https://mail.google.com/mail/u/0/#all/1a20d1e7be5561a4)
 - [negocio] Anuncia con antelación una oferta de Cyber Monday (primer mes al 50 %) y una subida de precios en enero para quien no esté dentro: técnica de urgencia con fecha.
+
+## 2026-11-30 · Get 50% off your first month inside TLM
+[Gmail](https://mail.google.com/mail/u/0/#all/1a22c05dece23ca7)
+- [negocio] Ejecuta la oferta de Cyber Monday anunciada el 24-11 (primer mes de su membresía TLM al 50 %): anuncio previo y correo el día señalado.

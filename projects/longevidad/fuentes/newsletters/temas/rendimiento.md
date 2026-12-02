@@ -4,10 +4,12 @@
 
 Qué entra: fisiología del deporte, deportistas, competición (menos prioritario para el proyecto).
 
-110 ideas. La más reciente, del 2026-11-17.
+112 ideas. La más reciente, del 2026-11-29.
 
 ## 2026
 
+- **2026-11-29 · FISSAC** — Entrevista a Clare Minahan (Universidad de Griffith, Instituto Australiano del Deporte), 25 años estudiando fisiología femenina: si hay que entrenar fuerza en la fase folicular y aflojar en la lútea y si los anticonceptivos afectan al rendimiento (el correo no da las respuestas). · [Clare Minahan, lactato exógeno y una noticia que llevábamos años esperando](https://mail.google.com/mail/u/0/#all/1a22651f9859c412)
+- **2026-11-29 · FISSAC** — Lactato exógeno como nuevo combustible para deportistas de resistencia, cuando ya no se pueden absorber más hidratos (Aitor Viribay); y el debate abierto sobre si la fatiga mental empeora el rendimiento físico (Darías Holgado). · [Clare Minahan, lactato exógeno y una noticia que llevábamos años esperando](https://mail.google.com/mail/u/0/#all/1a22651f9859c412)
 - **2026-11-17 · Doc Lyss** — Sobre el ciclo menstrual y el rendimiento: a veces se ven cambios de fuerza a lo largo del mes, pero son muy variables y pueden deberse más a los síntomas y a la percepción que al ciclo en sí. · [FED, FIT, FERREL (and smart bby girls!!)](https://mail.google.com/mail/u/0/#all/1a1eb666e583bdf7)
 - **2026-11-08 · FISSAC** — El lactato (Ricardo Mora): de culpable de la fatiga a posible ayuda ergogénica; pero en reposo, un lactato alto delata mala salud metabólica. · [El corazón del deportista, lactato y un encuentro en Barcelona](https://mail.google.com/mail/u/0/#all/1a1bc52cba1116d5)
 - **2026-11-04 · Doc Lyss** — Defiende combinar carrera y fuerza («entrenamiento híbrido») porque cada una beneficia a la otra, frente a los programas que separan corredores y levantadores. · [At 13, I decided I wasn't going to accept this](https://mail.google.com/mail/u/0/#all/1a1a768cd485c8b8)

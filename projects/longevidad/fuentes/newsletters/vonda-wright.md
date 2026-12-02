@@ -61,3 +61,11 @@ Traumatóloga especializada en mujeres y longevidad del esqueleto. Newsletter se
 [Gmail](https://mail.google.com/mail/u/0/#all/1a1f9482ef8485c7)
 - [cancer, habitos] Con la ginecóloga y empresaria Shannon Klingman: tras un cáncer de mama lobulillar cambió su fuerza, alimentación, sueño y recuperación; los hábitos no garantizan no enfermar, pero son lo que está en tu mano. Pide más investigación sobre el cáncer lobulillar.
 - [negocio] Historia personal inspiradora como gancho del episodio, y la marca de la invitada (Lume, desodorante) como recomendación al final.
+
+## 2026-11-27 · How to Lose Fat Without Losing Muscle
+[Gmail](https://mail.google.com/mail/u/0/#all/1a21da4e896bffb3)
+- [metabolismo, fuerza-musculo, menopausia] Con Bill Campbell (Universidad del Sur de Florida): perder grasa sin perder músculo en la mediana edad se apoya en tres cosas: fuerza al menos dos veces por semana cerca de la fatiga («tu pesado es tu pesado»), proteína suficiente y sueño.
+- [sueno, metabolismo] Dormir poco puede frenar la pérdida de grasa aunque se coman las mismas calorías.
+- [fuerza-musculo, ejercicio-aerobico] Ella misma perdió unos 1,4 kg de músculo preparando un reto de resistencia de 127 km: hasta los expertos tienen que vigilar y ajustar.
+- [menopausia, metabolismo] Campbell plantea que en la perimenopausia quizá compense priorizar fuerza, constancia, sueño y sentirse bien, en vez de perseguir la pérdida de peso a toda costa. Mensaje muy alineado con el proyecto.
+- [negocio] Episodio del pódcast con invitado experto y anuncio de su suplemento para el hueso al pie.

@@ -4,10 +4,14 @@
 
 Qué entra: cuánta, cuándo, fuentes, restricción proteica.
 
-19 ideas. La más reciente, del 2026-11-12.
+23 ideas. La más reciente, del 2026-11-27.
 
 ## 2026
 
+- **2026-11-27 · Longevity Daily** — Tres cifras para organizar el día: 30-40 g de proteína por comida, unos 30 g de fibra al día y 30 plantas distintas a la semana. Basan la cifra por comida en un estudio solo con hombres (los de 71 años necesitaron unos 0,4 g/kg por comida para la respuesta máxima, frente a 0,24 en jóvenes). ⚠️ Matiza a Longevity Daily, 2026-11-06 (108 mujeres de 40-77: mismo músculo con 0,8 g/kg al día). · [What does a good day of eating look like?](https://mail.google.com/mail/u/0/#all/1a21df4a590fd12b)
+- **2026-11-27 · Longevity Daily** — En 2.066 personas de 70-79 años (Health ABC), el quinto que más proteína comía perdió un 40 % menos de masa magra en 3 años que el que menos. · [What does a good day of eating look like?](https://mail.google.com/mail/u/0/#all/1a21df4a590fd12b)
+- **2026-11-27 · Longevity Daily** — Sobre la revisión de Wisconsin (más de 350 estudios) que sugiere comer menos proteína para envejecer más despacio: el aviso va para sedentarios que comen de más; los mayores suelen necesitar más. · [What does a good day of eating look like?](https://mail.google.com/mail/u/0/#all/1a21df4a590fd12b)
+- **2026-11-27 · Longevity Daily** — Desayuno ejemplo: 300 g de yogur griego, 2 huevos, frambuesas y chía (unos 42 g de proteína). Si solo cambias una cosa, que sea el desayuno de tostada y café. Coincide con el artículo de Ana sobre el desayuno español. · [What does a good day of eating look like?](https://mail.google.com/mail/u/0/#all/1a21df4a590fd12b)
 - **2026-11-12 · Examine** — En mayores, una dieta vegana redujo músculo frente a una omnívora, probablemente porque aportaba menos calorías y proteína; con las mismas calorías y proteína, la vegana sostiene igual el músculo. · [Top 5 Study Summaries for November 2026](https://mail.google.com/mail/u/0/#all/1a1d0d70c7fdb6b1)
 - **2026-11-08 · Peter Attia, M.D.** — Una revisión de más de 350 estudios (Cell Press Blue) sostiene que restringir proteína o ciertos aminoácidos alarga la vida en levaduras, gusanos, moscas y roedores y propone dietas así para el envejecimiento humano. Attia lo analiza a fondo (el correo no da la conclusión; con la edad el músculo responde peor a la proteína, y eso pesa en contra). ⚠️ Debate abierto: restricción proteica frente a proteína alta. · [Less protein, longer life?](https://mail.google.com/mail/u/0/#all/1a1bb08e2844f58e)
 - **2026-11-06 · Longevity Daily** — En 108 mujeres de 40 a 77 años que levantaron peso 3 veces por semana durante 12 semanas, la ganancia de músculo fue la misma con 0,8, 1,6 o 2,2 g de proteína por kg al día (un ensayo). ⚠️ Matiza las recomendaciones de proteína alta (30-40 g por comida) de otras fuentes. · [Your screening schedule, on one page](https://mail.google.com/mail/u/0/#all/1a1b1cf44e2d76f9)

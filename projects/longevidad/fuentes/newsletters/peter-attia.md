@@ -234,3 +234,8 @@ Sin contenido útil (recibo de la membresía).
 ## 2026-11-23 · Cold therapy: pros, cons, and its impact on longevity
 [Gmail](https://mail.google.com/mail/u/0/#all/1a2084824198026a)
 - [calor-frio, fuerza-musculo, salud-mental] AMA abierto sobre el frío (inmersión, crioterapia, duchas): alivia las agujetas sin bajar los marcadores de inflamación; sube noradrenalina y dopamina y un ensayo lo probó en depresión; la grasa parda activada por el frío hace poco por perder grasa; poca evidencia de beneficio para la longevidad. El frío justo después de entrenar puede restar ganancias de músculo y fuerza: cuidar el momento.
+
+## 2026-11-29 · How well do aging clocks generalize across populations?
+[Gmail](https://mail.google.com/mail/u/0/#all/1a2272e2a7dcf590)
+- [analiticas-cribados, envejecimiento] Los relojes de edad biológica (metilación) prometen más de lo que demuestran: les afecta la variabilidad biológica y técnica, y uno que funciona en una población puede fallar en otra. Un estudio nuevo lo pone a prueba en poblaciones genéticamente diversas (el correo solo da el resumen).
+- [negocio] Vuelve a pedir a los socios premium que propongan temas, y anuncia que busca médico para su consulta: la newsletter también sirve de escaparate de la clínica.

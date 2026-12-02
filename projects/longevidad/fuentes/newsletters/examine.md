@@ -141,3 +141,11 @@ Equipo de investigadores, dietistas y farmacéuticos que resume la evidencia sob
 ## 2026-11-24 · [Examine] Black Friday: Save over 20%
 [Gmail](https://mail.google.com/mail/u/0/#all/1a20e8ac5580024a)
 - [negocio] Rebajas de Black Friday (más del 20 %) hasta el 30 de noviembre, con lista previa de «madrugadores» que tienen un día de acceso anticipado y sorteo de suscripciones.
+
+## 2026-11-27 · Right supplement — wrong version?
+[Gmail](https://mail.google.com/mail/u/0/#all/1a21df33f4be805f)
+- [suplementos, menopausia] Colágeno: el hidrolizado (péptidos, unos 10 g al día) y el tipo II no desnaturalizado (unos 40 mg al día) son productos distintos, con mecanismos y dosis 250 veces diferentes. Para la piel, los resultados del hidrolizado se ponen en duda (metaanálisis 2025 y reanálisis 2026); para la artrosis, ambos prometen pero con poca evidencia.
+- [suplementos, cardiovascular, salud-mental] Omega-3: el de lino (ALA) no equivale al de pescado (EPA y DHA); la conversión de ALA es limitada. EPA y DHA bajan los triglicéridos y el ALA apenas; el DHA puede subir algo el LDL; las fórmulas ricas en EPA podrían ayudar más con los síntomas depresivos (evidencia mixta).
+- [suplementos] Probióticos: importa la cepa, no el número de bacterias; *L. rhamnosus* GG tiene pruebas para prevenir la diarrea por antibióticos, pero no se pueden extrapolar a otras cepas de la misma especie.
+- [suplementos, nutricion, cardiovascular] Fibra: para bajar el colesterol sirven las fibras solubles viscosas que forman gel (como el psyllium); la inulina, aunque sea soluble, convence mucho menos.
+- [negocio] Artículo útil de verdad metido dentro de la campaña de Black Friday (precios tachados, garantía de 60 días) y un seminario web en directo como gancho: contenido primero, oferta en medio.

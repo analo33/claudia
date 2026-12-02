@@ -4,10 +4,11 @@
 
 Qué entra: prevención, detección precoz, tratamiento.
 
-66 ideas. La más reciente, del 2026-11-20.
+67 ideas. La más reciente, del 2026-11-27.
 
 ## 2026
 
+- **2026-11-27 · Longevity Daily** — Fibra: los que más comían tenían un 15-30 % menos de mortalidad, cardiopatía, ictus, diabetes tipo 2 y cáncer colorrectal; el máximo beneficio con 25-29 g al día (*The Lancet*, 185 estudios y 58 ensayos). Subirla poco a poco. · [What does a good day of eating look like?](https://mail.google.com/mail/u/0/#all/1a21df4a590fd12b)
 - **2026-11-20 · Dra. Vonda Wright** — Con la ginecóloga y empresaria Shannon Klingman: tras un cáncer de mama lobulillar cambió su fuerza, alimentación, sueño y recuperación; los hábitos no garantizan no enfermar, pero son lo que está en tu mano. Pide más investigación sobre el cáncer lobulillar. · [What if your hardest chapter becomes your purpose?](https://mail.google.com/mail/u/0/#all/1a1f9482ef8485c7)
 - **2026-11-13 · Dra. Vonda Wright** — El cuerpo como cuenta bancaria física: cada año que inviertes en fuerza y capacidad es reserva para los imprevistos (ella tuvo un cáncer de mama seis semanas después de ganar un mundial). · [The 3 Non-Negotiables for a Strong, Durable Body as You Age](https://mail.google.com/mail/u/0/#all/1a1d53c3968cecc5)
 - **2026-11-12 · Examine** — El selenio diario se asoció a menos melanoma en unos 10 años de seguimiento, aunque podría ser casualidad (se probaron muchos resultados). · [Top 5 Study Summaries for November 2026](https://mail.google.com/mail/u/0/#all/1a1d0d70c7fdb6b1)

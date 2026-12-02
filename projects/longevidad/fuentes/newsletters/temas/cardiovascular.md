@@ -4,10 +4,14 @@
 
 Qué entra: colesterol, ApoB, tensión arterial, calcio coronario.
 
-80 ideas. La más reciente, del 2026-11-23.
+84 ideas. La más reciente, del 2026-11-27.
 
 ## 2026
 
+- **2026-11-27 · Examine** — Omega-3: el de lino (ALA) no equivale al de pescado (EPA y DHA); la conversión de ALA es limitada. EPA y DHA bajan los triglicéridos y el ALA apenas; el DHA puede subir algo el LDL; las fórmulas ricas en EPA podrían ayudar más con los síntomas depresivos (evidencia mixta). · [Right supplement — wrong version?](https://mail.google.com/mail/u/0/#all/1a21df33f4be805f)
+- **2026-11-27 · Examine** — Fibra: para bajar el colesterol sirven las fibras solubles viscosas que forman gel (como el psyllium); la inulina, aunque sea soluble, convence mucho menos. · [Right supplement — wrong version?](https://mail.google.com/mail/u/0/#all/1a21df33f4be805f)
+- **2026-11-27 · Longevity Daily** — Fibra: los que más comían tenían un 15-30 % menos de mortalidad, cardiopatía, ictus, diabetes tipo 2 y cáncer colorrectal; el máximo beneficio con 25-29 g al día (*The Lancet*, 185 estudios y 58 ensayos). Subirla poco a poco. · [What does a good day of eating look like?](https://mail.google.com/mail/u/0/#all/1a21df4a590fd12b)
+- **2026-11-27 · Longevity Daily** — En animales, el exceso de fosfato endureció los vasos y acortó la vida; no probado en personas. · [What does a good day of eating look like?](https://mail.google.com/mail/u/0/#all/1a21df4a590fd12b)
 - **2026-11-23 · Longevity Daily** — Un mes sin alcohol bajó la resistencia a la insulina un 26 % y la tensión más de un 6 % (94 personas, Londres). · [Which 2 of these 10 habits should you start?](https://mail.google.com/mail/u/0/#all/1a2095b4048c77bf)
 - **2026-11-22 · Peter Attia, M.D.** — Los estudios observacionales asocian vitamina D alta con menos enfermedad cardiovascular, diabetes, cáncer y mortalidad, pero los ensayos con suplementos no lo han confirmado. Fallo de diseño: daban la misma dosis a todos, sin mirar el nivel de partida. El ensayo TARGET-D es el primero de «tratar hasta un objetivo» (subir la 25(OH)D hasta un nivel); Attia avisa de que trae problemas nuevos. · [Vitamin D and cardiovascular disease: A missed TARGET?](https://mail.google.com/mail/u/0/#all/1a20322852c714c7)
 - **2026-11-16 · Longevity Daily** — Sauna (estudio finlandés de 20 años en 2.315 hombres): murió el 49 % con 1 sesión semanal, el 38 % con 2-3 y el 31 % con 4-7; otro estudio con la mitad de mujeres vio lo mismo para muerte cardiaca. Sesiones de más de 19 min se asociaron a menos muerte súbita que las de menos de 11. Observacional; solo sauna tradicional. · [Sauna, red light, breathwork: which are worth it?](https://mail.google.com/mail/u/0/#all/1a1e54e71c9eb2a0)

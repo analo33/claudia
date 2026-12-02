@@ -4,10 +4,12 @@
 
 Qué entra: qué medir, qué pruebas valen la pena.
 
-45 ideas. La más reciente, del 2026-11-25.
+47 ideas. La más reciente, del 2026-11-29.
 
 ## 2026
 
+- **2026-11-29 · Peter Attia, M.D.** — Los relojes de edad biológica (metilación) prometen más de lo que demuestran: les afecta la variabilidad biológica y técnica, y uno que funciona en una población puede fallar en otra. Un estudio nuevo lo pone a prueba en poblaciones genéticamente diversas (el correo solo da el resumen). · [How well do aging clocks generalize across populations?](https://mail.google.com/mail/u/0/#all/1a2272e2a7dcf590)
+- **2026-11-27 · Longevity Daily** — Nicoya (zona azul de Costa Rica): la ventaja de edad biológica pasó de unos 2 años a unos 4 meses al corregir cómo se comporta el test en edades altas. · [What does a good day of eating look like?](https://mail.google.com/mail/u/0/#all/1a21df4a590fd12b)
 - **2026-11-25 · Longevity Daily** — Cuatro pruebas caseras en 10 minutos: agarre (llevar la bolsa más pesada 60 s con cada mano), cadera (10 s a la pata coja con la cadera nivelada), gemelo (perímetro de pantorrilla: bajo si es menos de 33 cm en mujeres y 34 en hombres) y muslo (5 levantadas de silla con brazos cruzados: lento si tarda 12 s o más). · [Can you pass these 4 strength tests?](https://mail.google.com/mail/u/0/#all/1a213a899931bcf6)
 - **2026-11-24 · Longevity Daily** — Variabilidad de la frecuencia cardiaca (VFC/HRV): más variabilidad suele ser buena señal; baja con estrés, poco sueño, infecciones o alcohol, y con la edad. Compararse solo con una misma. Un día bajo no significa nada; varios días seguidos, aflojar el entrenamiento, dormir antes y sin alcohol; bajo y además te encuentras mal, día de descanso. · [What to do when your HRV drops](https://mail.google.com/mail/u/0/#all/1a20ef0422194adb)
 - **2026-11-13 · Longevity Daily** — Los análisis de sangre de demencia (p-tau217) predijeron más o menos igual que la lista de factores de riesgo clásicos y se dejaron la mitad de los casos. · [The 3 food swaps that matter most](https://mail.google.com/mail/u/0/#all/1a1d5dbe2eacd469)

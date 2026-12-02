@@ -4,10 +4,11 @@
 
 Qué entra: motivación, adherencia, cómo empezar y no abandonar.
 
-72 ideas. La más reciente, del 2026-11-24.
+73 ideas. La más reciente, del 2026-11-29.
 
 ## 2026
 
+- **2026-11-29 · FISSAC** — Más del 40 % de las personas mayores son inactivas pese a la evidencia; una serie de artículos en *The Lancet Healthy Longevity* explica que no es solo cuestión de fuerza de voluntad (Pedro L. Valenzuela). · [Clare Minahan, lactato exógeno y una noticia que llevábamos años esperando](https://mail.google.com/mail/u/0/#all/1a22651f9859c412)
 - **2026-11-24 · Longevity Daily** — Variabilidad de la frecuencia cardiaca (VFC/HRV): más variabilidad suele ser buena señal; baja con estrés, poco sueño, infecciones o alcohol, y con la edad. Compararse solo con una misma. Un día bajo no significa nada; varios días seguidos, aflojar el entrenamiento, dormir antes y sin alcohol; bajo y además te encuentras mal, día de descanso. · [What to do when your HRV drops](https://mail.google.com/mail/u/0/#all/1a20ef0422194adb)
 - **2026-11-23 · Longevity Daily** — Con los 5 hábitos básicos, a los 50 años las mujeres podían esperar vivir 14 años más que sin ninguno (los hombres, 12) (Circulation 2018). · [Which 2 of these 10 habits should you start?](https://mail.google.com/mail/u/0/#all/1a2095b4048c77bf)
 - **2026-11-23 · Longevity Daily** — Un hábito nuevo suele tardar 59-66 días en volverse automático (rango de 4 a 335); los que uno elige se mantienen mejor. · [Which 2 of these 10 habits should you start?](https://mail.google.com/mail/u/0/#all/1a2095b4048c77bf)

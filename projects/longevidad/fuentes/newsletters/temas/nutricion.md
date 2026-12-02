@@ -4,10 +4,16 @@
 
 Qué entra: patrones de dieta, ultraprocesados, fibra, alcohol, ayuno, alimentos concretos.
 
-98 ideas. La más reciente, del 2026-11-23.
+104 ideas. La más reciente, del 2026-11-27.
 
 ## 2026
 
+- **2026-11-27 · Examine** — Fibra: para bajar el colesterol sirven las fibras solubles viscosas que forman gel (como el psyllium); la inulina, aunque sea soluble, convence mucho menos. · [Right supplement — wrong version?](https://mail.google.com/mail/u/0/#all/1a21df33f4be805f)
+- **2026-11-27 · Longevity Daily** — Tres cifras para organizar el día: 30-40 g de proteína por comida, unos 30 g de fibra al día y 30 plantas distintas a la semana. Basan la cifra por comida en un estudio solo con hombres (los de 71 años necesitaron unos 0,4 g/kg por comida para la respuesta máxima, frente a 0,24 en jóvenes). ⚠️ Matiza a Longevity Daily, 2026-11-06 (108 mujeres de 40-77: mismo músculo con 0,8 g/kg al día). · [What does a good day of eating look like?](https://mail.google.com/mail/u/0/#all/1a21df4a590fd12b)
+- **2026-11-27 · Longevity Daily** — Fibra: los que más comían tenían un 15-30 % menos de mortalidad, cardiopatía, ictus, diabetes tipo 2 y cáncer colorrectal; el máximo beneficio con 25-29 g al día (*The Lancet*, 185 estudios y 58 ensayos). Subirla poco a poco. · [What does a good day of eating look like?](https://mail.google.com/mail/u/0/#all/1a21df4a590fd12b)
+- **2026-11-27 · Longevity Daily** — Más de 30 plantas distintas a la semana se asociaron a más bacterias productoras de ácidos grasos de cadena corta (American Gut Project, más de 11.000 personas); hierbas, especias, frutos secos y legumbres cuentan. · [What does a good day of eating look like?](https://mail.google.com/mail/u/0/#all/1a21df4a590fd12b)
+- **2026-11-27 · Longevity Daily** — Desayuno ejemplo: 300 g de yogur griego, 2 huevos, frambuesas y chía (unos 42 g de proteína). Si solo cambias una cosa, que sea el desayuno de tostada y café. Coincide con el artículo de Ana sobre el desayuno español. · [What does a good day of eating look like?](https://mail.google.com/mail/u/0/#all/1a21df4a590fd12b)
+- **2026-11-27 · Longevity Daily** — En unos 7.500 adultos alemanes, comer de forma más constante alimentos densos en nutrientes se asoció a envejecimiento biológico más lento (10 patrones comparados, como mediterránea, DASH y MIND). · [What does a good day of eating look like?](https://mail.google.com/mail/u/0/#all/1a21df4a590fd12b)
 - **2026-11-23 · Longevity Daily** — Dormir poco hace comer unas 385 kcal más al día (revisión de experimentos de sueño). · [Which 2 of these 10 habits should you start?](https://mail.google.com/mail/u/0/#all/1a2095b4048c77bf)
 - **2026-11-23 · Longevity Daily** — Un mes sin alcohol bajó la resistencia a la insulina un 26 % y la tensión más de un 6 % (94 personas, Londres). · [Which 2 of these 10 habits should you start?](https://mail.google.com/mail/u/0/#all/1a2095b4048c77bf)
 - **2026-11-19 · Examine** — Almidón resistente: el almidón que no se digiere en el intestino delgado funciona como fibra prebiótica (alimenta la microbiota y aumenta el butirato). Está en legumbres, plátano verde, avena cruda y en patata, arroz o pasta cocidos y luego enfriados. · [When is starch more like fiber?](https://mail.google.com/mail/u/0/#all/1a1f4eafd44ba266)

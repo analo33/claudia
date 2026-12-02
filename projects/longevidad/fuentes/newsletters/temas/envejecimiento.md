@@ -4,10 +4,15 @@
 
 Qué entra: biología, mitocondrias, centenarios, cómo priorizar intervenciones.
 
-84 ideas. La más reciente, del 2026-11-23.
+89 ideas. La más reciente, del 2026-11-29.
 
 ## 2026
 
+- **2026-11-29 · FISSAC** — Más del 40 % de las personas mayores son inactivas pese a la evidencia; una serie de artículos en *The Lancet Healthy Longevity* explica que no es solo cuestión de fuerza de voluntad (Pedro L. Valenzuela). · [Clare Minahan, lactato exógeno y una noticia que llevábamos años esperando](https://mail.google.com/mail/u/0/#all/1a22651f9859c412)
+- **2026-11-29 · Peter Attia, M.D.** — Los relojes de edad biológica (metilación) prometen más de lo que demuestran: les afecta la variabilidad biológica y técnica, y uno que funciona en una población puede fallar en otra. Un estudio nuevo lo pone a prueba en poblaciones genéticamente diversas (el correo solo da el resumen). · [How well do aging clocks generalize across populations?](https://mail.google.com/mail/u/0/#all/1a2272e2a7dcf590)
+- **2026-11-27 · Longevity Daily** — Sobre la revisión de Wisconsin (más de 350 estudios) que sugiere comer menos proteína para envejecer más despacio: el aviso va para sedentarios que comen de más; los mayores suelen necesitar más. · [What does a good day of eating look like?](https://mail.google.com/mail/u/0/#all/1a21df4a590fd12b)
+- **2026-11-27 · Longevity Daily** — Nicoya (zona azul de Costa Rica): la ventaja de edad biológica pasó de unos 2 años a unos 4 meses al corregir cómo se comporta el test en edades altas. · [What does a good day of eating look like?](https://mail.google.com/mail/u/0/#all/1a21df4a590fd12b)
+- **2026-11-27 · Longevity Daily** — En unos 7.500 adultos alemanes, comer de forma más constante alimentos densos en nutrientes se asoció a envejecimiento biológico más lento (10 patrones comparados, como mediterránea, DASH y MIND). · [What does a good day of eating look like?](https://mail.google.com/mail/u/0/#all/1a21df4a590fd12b)
 - **2026-11-23 · Longevity Daily** — La «curva en U» de la felicidad: en 145 países la satisfacción vital baja en los 30-40, toca fondo a finales de los 40 y luego sube, en hombres y mujeres. Mensaje esperanzador para el público de 45-60. · [Which 2 of these 10 habits should you start?](https://mail.google.com/mail/u/0/#all/1a2095b4048c77bf)
 - **2026-11-23 · Longevity Daily** — Con los 5 hábitos básicos, a los 50 años las mujeres podían esperar vivir 14 años más que sin ninguno (los hombres, 12) (Circulation 2018). · [Which 2 of these 10 habits should you start?](https://mail.google.com/mail/u/0/#all/1a2095b4048c77bf)
 - **2026-11-20 · Longevity Daily** — En frágiles de unos 80 años, 6 meses de ejercicio supervisado y suplemento nutricional mejoraron fragilidad, fuerza de prensión y velocidad de marcha (España). · [Plasma, stem cells, oxygen chambers: worth it?](https://mail.google.com/mail/u/0/#all/1a1f9e8842972cb2)

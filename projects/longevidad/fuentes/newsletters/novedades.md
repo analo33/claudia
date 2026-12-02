@@ -2,6 +2,32 @@
 
 Un bloque por actualización, el más reciente arriba. Lo escribe la skill `newsletter-archive` cada lunes.
 
+## Semana del 2026-11-30
+
+Correos nuevos: 6 (Longevity Daily: 1, Examine: 1, Peter Attia: 1, FISSAC: 1, Dra. Vonda Wright: 1, Doc Lyss: 1). Los demás correos de la semana ya estaban en la carga inicial.
+
+Lo más útil:
+
+- **Un día de comida con 30-30-30.** 30-40 g de proteína por comida, unos 30 g de fibra al día y 30 plantas distintas a la semana, con un desayuno de yogur griego y huevos de unos 42 g de proteína (Longevity Daily, 2026-11-27). Encaja con el artículo de Ana sobre el desayuno español; la fibra tiene buena base: el mayor beneficio está en 25-29 g al día (*The Lancet*).
+- **Perimenopausia: fuerza antes que báscula.** Bill Campbell, en el pódcast de Vonda Wright, plantea que en esta etapa quizá compense priorizar fuerza, constancia y sueño en vez de perseguir la pérdida de peso; y dormir poco frena la pérdida de grasa con las mismas calorías (Dra. Vonda Wright, 2026-11-27). Es justo el mensaje del proyecto.
+- **El mismo nombre, otro suplemento.** El colágeno hidrolizado (unos 10 g) y el tipo II (unos 40 mg) no son intercambiables, y los datos para la piel se ponen en duda; el omega-3 de lino no equivale al de pescado; en probióticos manda la cepa, y para el colesterol, la fibra viscosa tipo psyllium (Examine, 2026-11-27). Muy útil para un público al que le venden colágeno sin parar.
+- **Por qué los mayores no se mueven.** Más del 40 % de las personas mayores son inactivas y no es solo fuerza de voluntad (*The Lancet Healthy Longevity*, en FISSAC, 2026-11-29).
+- **Relojes de edad biológica, con cautela.** Pueden fallar fuera de la población en la que se crearon (Peter Attia, 2026-11-29), y la ventaja de la zona azul de Nicoya baja de unos 2 años a unos 4 meses al corregir el test (Longevity Daily, 2026-11-27).
+
+Contradicciones:
+
+- **Proteína por comida.** Longevity Daily (2026-11-27) vuelve a recomendar 30-40 g por comida, pero se basa en un estudio solo con hombres, y la misma newsletter contó que en 108 mujeres de 40-77 años 0,8 g/kg al día dio el mismo músculo (2026-11-06). Es un matiz más que una contradicción: repartir la proteína ayuda, pero no hay que dar cifras altas como indiscutibles. La postura del proyecto (1,2-1,6 g/kg, 25-30 g por comida) sigue siendo prudente.
+
+Ideas de contenido:
+
+- `carrusel · colágeno · «¿Tomas colágeno? Mira la etiqueta: hidrolizado o tipo II no son lo mismo (y para la piel, la evidencia flojea)»`
+- `newsletter · perimenopausia y peso · «En la perimenopausia, deja de pelearte con la báscula: fuerza, proteína y sueño primero»`
+- `reel · fibra y plantas · «El reto de las 30 plantas a la semana: las especias y el perejil también cuentan»`
+
+Para el negocio:
+
+- FISSAC lanza app propia (iOS). Examine mete un artículo útil dentro de la campaña de Black Friday. Longevity Daily trabaja en series de varios correos (pruebas de fuerza el miércoles, comida el viernes, cierre el lunes) y reaprovecha sus publicaciones de Instagram. Doc Lyss ejecuta la oferta de Cyber Monday que anunció una semana antes.
+
 ## Semana del 2026-11-23 · Carga inicial (todo el histórico)
 
 Correos procesados: 315, todos los recibidos desde la suscripción. Por fuente: FISSAC 186 (desde 2020), Peter Attia 55, Longevity Daily 25, Examine 23, Doc Lyss 15, Dra. Vonda Wright 11. Resultado: 1.396 ideas repartidas en 22 temas (`temas/`).

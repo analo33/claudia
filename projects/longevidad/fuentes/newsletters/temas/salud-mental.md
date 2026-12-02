@@ -4,10 +4,12 @@
 
 Qué entra: depresión, ansiedad, estrés, emociones, propósito.
 
-50 ideas. La más reciente, del 2026-11-24.
+52 ideas. La más reciente, del 2026-11-27.
 
 ## 2026
 
+- **2026-11-27 · Examine** — Omega-3: el de lino (ALA) no equivale al de pescado (EPA y DHA); la conversión de ALA es limitada. EPA y DHA bajan los triglicéridos y el ALA apenas; el DHA puede subir algo el LDL; las fórmulas ricas en EPA podrían ayudar más con los síntomas depresivos (evidencia mixta). · [Right supplement — wrong version?](https://mail.google.com/mail/u/0/#all/1a21df33f4be805f)
+- **2026-11-27 · Longevity Daily** — Participar en al menos una actividad social se asoció a mejor memoria, y tres o más, a la mejor (57.793 mayores de 24 países, observacional). · [What does a good day of eating look like?](https://mail.google.com/mail/u/0/#all/1a21df4a590fd12b)
 - **2026-11-24 · Longevity Daily** — El nervio vago es la vía principal del sistema de «freno»; una espiración lenta lo activa. La oreja (trago) es el único sitio donde una rama llega a la piel; la estimulación ahí subió la VFC un 18 % durante una sesión de 10 min en 24 jóvenes (sin placebo). · [What to do when your HRV drops](https://mail.google.com/mail/u/0/#all/1a20ef0422194adb)
 - **2026-11-23 · Longevity Daily** — La «curva en U» de la felicidad: en 145 países la satisfacción vital baja en los 30-40, toca fondo a finales de los 40 y luego sube, en hombres y mujeres. Mensaje esperanzador para el público de 45-60. · [Which 2 of these 10 habits should you start?](https://mail.google.com/mail/u/0/#all/1a2095b4048c77bf)
 - **2026-11-23 · Peter Attia, M.D.** — AMA abierto sobre el frío (inmersión, crioterapia, duchas): alivia las agujetas sin bajar los marcadores de inflamación; sube noradrenalina y dopamina y un ensayo lo probó en depresión; la grasa parda activada por el frío hace poco por perder grasa; poca evidencia de beneficio para la longevidad. El frío justo después de entrenar puede restar ganancias de músculo y fuerza: cuidar el momento. · [Cold therapy: pros, cons, and its impact on longevity](https://mail.google.com/mail/u/0/#all/1a2084824198026a)

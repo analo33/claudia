@@ -4,10 +4,13 @@
 
 Qué entra: entrenamiento de fuerza, potencia, masa muscular, sarcopenia.
 
-102 ideas. La más reciente, del 2026-11-25.
+105 ideas. La más reciente, del 2026-11-27.
 
 ## 2026
 
+- **2026-11-27 · Longevity Daily** — En 2.066 personas de 70-79 años (Health ABC), el quinto que más proteína comía perdió un 40 % menos de masa magra en 3 años que el que menos. · [What does a good day of eating look like?](https://mail.google.com/mail/u/0/#all/1a21df4a590fd12b)
+- **2026-11-27 · Dra. Vonda Wright** — Con Bill Campbell (Universidad del Sur de Florida): perder grasa sin perder músculo en la mediana edad se apoya en tres cosas: fuerza al menos dos veces por semana cerca de la fatiga («tu pesado es tu pesado»), proteína suficiente y sueño. · [How to Lose Fat Without Losing Muscle](https://mail.google.com/mail/u/0/#all/1a21da4e896bffb3)
+- **2026-11-27 · Dra. Vonda Wright** — Ella misma perdió unos 1,4 kg de músculo preparando un reto de resistencia de 127 km: hasta los expertos tienen que vigilar y ajustar. · [How to Lose Fat Without Losing Muscle](https://mail.google.com/mail/u/0/#all/1a21da4e896bffb3)
 - **2026-11-25 · Longevity Daily** — Cuatro pruebas caseras en 10 minutos: agarre (llevar la bolsa más pesada 60 s con cada mano), cadera (10 s a la pata coja con la cadera nivelada), gemelo (perímetro de pantorrilla: bajo si es menos de 33 cm en mujeres y 34 en hombres) y muslo (5 levantadas de silla con brazos cruzados: lento si tarda 12 s o más). · [Can you pass these 4 strength tests?](https://mail.google.com/mail/u/0/#all/1a213a899931bcf6)
 - **2026-11-25 · Longevity Daily** — Por cada 5 kg menos de fuerza de prensión, un 16 % más de mortalidad (PURE, 139.691 adultos); el cuartil más débil, un 67 % más (BMJ, 53.476 personas); los más lentos levantándose de la silla, el doble. Una pantorrilla pequeña se asoció a 2,4 veces más mortalidad. · [Can you pass these 4 strength tests?](https://mail.google.com/mail/u/0/#all/1a213a899931bcf6)
 - **2026-11-25 · Longevity Daily** — Más fuerza en los abductores de cadera y en los flexores se asoció a menos caídas en un año (94 adultos de 69 años de mediana, 2/3 mujeres). · [Can you pass these 4 strength tests?](https://mail.google.com/mail/u/0/#all/1a213a899931bcf6)

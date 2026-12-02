@@ -206,3 +206,17 @@ Remitente: livebetter@longevitydaily.com · Web: https://www.longevitydaily.com/
 - [equilibrio-movilidad, fuerza-musculo] Más fuerza en los abductores de cadera y en los flexores se asoció a menos caídas en un año (94 adultos de 69 años de mediana, 2/3 mujeres).
 - [fuerza-musculo] Sesión de 30 min dos veces por semana que entrena los cuatro: levantarse de la silla o sentadilla goblet, subir a un escalón o elevaciones laterales de pierna, elevaciones de talón y paseo del granjero; repetir las pruebas a las 8 semanas.
 - [negocio] Las pruebas caseras con puntos de corte son un formato perfecto para calculadora o test de captación (fase 2 de Ana).
+
+## 2026-11-27 · What does a good day of eating look like?
+[Gmail](https://mail.google.com/mail/u/0/#all/1a21df4a590fd12b)
+- [proteina, nutricion] Tres cifras para organizar el día: 30-40 g de proteína por comida, unos 30 g de fibra al día y 30 plantas distintas a la semana. Basan la cifra por comida en un estudio solo con hombres (los de 71 años necesitaron unos 0,4 g/kg por comida para la respuesta máxima, frente a 0,24 en jóvenes). ⚠️ Matiza a Longevity Daily, 2026-11-06 (108 mujeres de 40-77: mismo músculo con 0,8 g/kg al día).
+- [proteina, fuerza-musculo] En 2.066 personas de 70-79 años (Health ABC), el quinto que más proteína comía perdió un 40 % menos de masa magra en 3 años que el que menos.
+- [proteina, envejecimiento] Sobre la revisión de Wisconsin (más de 350 estudios) que sugiere comer menos proteína para envejecer más despacio: el aviso va para sedentarios que comen de más; los mayores suelen necesitar más.
+- [nutricion, cardiovascular, cancer] Fibra: los que más comían tenían un 15-30 % menos de mortalidad, cardiopatía, ictus, diabetes tipo 2 y cáncer colorrectal; el máximo beneficio con 25-29 g al día (*The Lancet*, 185 estudios y 58 ensayos). Subirla poco a poco.
+- [nutricion] Más de 30 plantas distintas a la semana se asociaron a más bacterias productoras de ácidos grasos de cadena corta (American Gut Project, más de 11.000 personas); hierbas, especias, frutos secos y legumbres cuentan.
+- [proteina, nutricion] Desayuno ejemplo: 300 g de yogur griego, 2 huevos, frambuesas y chía (unos 42 g de proteína). Si solo cambias una cosa, que sea el desayuno de tostada y café. Coincide con el artículo de Ana sobre el desayuno español.
+- [cerebro, salud-mental] Participar en al menos una actividad social se asoció a mejor memoria, y tres o más, a la mejor (57.793 mayores de 24 países, observacional).
+- [envejecimiento, analiticas-cribados] Nicoya (zona azul de Costa Rica): la ventaja de edad biológica pasó de unos 2 años a unos 4 meses al corregir cómo se comporta el test en edades altas.
+- [nutricion, envejecimiento] En unos 7.500 adultos alemanes, comer de forma más constante alimentos densos en nutrientes se asoció a envejecimiento biológico más lento (10 patrones comparados, como mediterránea, DASH y MIND).
+- [cardiovascular] En animales, el exceso de fosfato endureció los vasos y acortó la vida; no probado en personas.
+- [negocio] Serie temática de varios correos (pruebas de fuerza el miércoles, comida el viernes, cierre el lunes), infografía de un día de comida reaprovechada de Instagram y biblioteca de pago con 12 días tipo y lista de la compra.

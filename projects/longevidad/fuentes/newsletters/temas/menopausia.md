@@ -4,10 +4,14 @@
 
 Qué entra: perimenopausia, terapia hormonal, ciclo, embarazo, suelo pélvico, piel, sexualidad.
 
-79 ideas. La más reciente, del 2026-11-17.
+83 ideas. La más reciente, del 2026-11-29.
 
 ## 2026
 
+- **2026-11-29 · FISSAC** — Entrevista a Clare Minahan (Universidad de Griffith, Instituto Australiano del Deporte), 25 años estudiando fisiología femenina: si hay que entrenar fuerza en la fase folicular y aflojar en la lútea y si los anticonceptivos afectan al rendimiento (el correo no da las respuestas). · [Clare Minahan, lactato exógeno y una noticia que llevábamos años esperando](https://mail.google.com/mail/u/0/#all/1a22651f9859c412)
+- **2026-11-27 · Examine** — Colágeno: el hidrolizado (péptidos, unos 10 g al día) y el tipo II no desnaturalizado (unos 40 mg al día) son productos distintos, con mecanismos y dosis 250 veces diferentes. Para la piel, los resultados del hidrolizado se ponen en duda (metaanálisis 2025 y reanálisis 2026); para la artrosis, ambos prometen pero con poca evidencia. · [Right supplement — wrong version?](https://mail.google.com/mail/u/0/#all/1a21df33f4be805f)
+- **2026-11-27 · Dra. Vonda Wright** — Con Bill Campbell (Universidad del Sur de Florida): perder grasa sin perder músculo en la mediana edad se apoya en tres cosas: fuerza al menos dos veces por semana cerca de la fatiga («tu pesado es tu pesado»), proteína suficiente y sueño. · [How to Lose Fat Without Losing Muscle](https://mail.google.com/mail/u/0/#all/1a21da4e896bffb3)
+- **2026-11-27 · Dra. Vonda Wright** — Campbell plantea que en la perimenopausia quizá compense priorizar fuerza, constancia, sueño y sentirse bien, en vez de perseguir la pérdida de peso a toda costa. Mensaje muy alineado con el proyecto. · [How to Lose Fat Without Losing Muscle](https://mail.google.com/mail/u/0/#all/1a21da4e896bffb3)
 - **2026-11-17 · Doc Lyss** — Lo que necesitan las mujeres no es un entrenamiento sofisticado, sino un plan sólido con cardio, fuerza y algo de potencia, más nutrición y hábitos que lo sostengan, y saber ajustarlo a síntomas, recuperación y circunstancias sin abandonar. · [FED, FIT, FERREL (and smart bby girls!!)](https://mail.google.com/mail/u/0/#all/1a1eb666e583bdf7)
 - **2026-11-17 · Doc Lyss** — Sobre el ciclo menstrual y el rendimiento: a veces se ven cambios de fuerza a lo largo del mes, pero son muy variables y pueden deberse más a los síntomas y a la percepción que al ciclo en sí. · [FED, FIT, FERREL (and smart bby girls!!)](https://mail.google.com/mail/u/0/#all/1a1eb666e583bdf7)
 - **2026-11-17 · Doc Lyss** — Insiste en que comer poco sabotea el entrenamiento de las mujeres (tiene vídeos sobre ello). · [FED, FIT, FERREL (and smart bby girls!!)](https://mail.google.com/mail/u/0/#all/1a1eb666e583bdf7)

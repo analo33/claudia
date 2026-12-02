@@ -4,10 +4,11 @@
 
 Qué entra: Alzheimer, cognición, vista y oído.
 
-42 ideas. La más reciente, del 2026-11-20.
+43 ideas. La más reciente, del 2026-11-27.
 
 ## 2026
 
+- **2026-11-27 · Longevity Daily** — Participar en al menos una actividad social se asoció a mejor memoria, y tres o más, a la mejor (57.793 mayores de 24 países, observacional). · [What does a good day of eating look like?](https://mail.google.com/mail/u/0/#all/1a21df4a590fd12b)
 - **2026-11-20 · Longevity Daily** — Una caída se asoció a un 70 % más de demencia, pero los más activos tuvieron menos de la mitad de riesgo, se hubieran caído o no (44.488 mayores de 60). · [Plasma, stem cells, oxygen chambers: worth it?](https://mail.google.com/mail/u/0/#all/1a1f9e8842972cb2)
 - **2026-11-18 · Peter Attia, M.D.** — El cerebro depende de lo que le llega por los sentidos (oído, vista, equilibrio, propiocepción); cuando esa información se degrada con la edad sube el riesgo de demencia. El artículo analiza si la pérdida sensorial es marcador, acelerador o causa, y qué se puede hacer. Coincide con Longevity Daily (2026-11-02): revisar oído y vista. · [Guarding and reinvigorating the senses to protect against dementia](https://mail.google.com/mail/u/0/#all/1a1ee883f7c9501a)
 - **2026-11-13 · Longevity Daily** — Los análisis de sangre de demencia (p-tau217) predijeron más o menos igual que la lista de factores de riesgo clásicos y se dejaron la mitad de los casos. · [The 3 food swaps that matter most](https://mail.google.com/mail/u/0/#all/1a1d5dbe2eacd469)

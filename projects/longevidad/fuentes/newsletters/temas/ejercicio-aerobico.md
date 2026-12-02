@@ -4,10 +4,11 @@
 
 Qué entra: zona 2, VO2max, HIIT, zonas de entrenamiento, pasos.
 
-89 ideas. La más reciente, del 2026-11-17.
+90 ideas. La más reciente, del 2026-11-27.
 
 ## 2026
 
+- **2026-11-27 · Dra. Vonda Wright** — Ella misma perdió unos 1,4 kg de músculo preparando un reto de resistencia de 127 km: hasta los expertos tienen que vigilar y ajustar. · [How to Lose Fat Without Losing Muscle](https://mail.google.com/mail/u/0/#all/1a21da4e896bffb3)
 - **2026-11-17 · Doc Lyss** — Lo que necesitan las mujeres no es un entrenamiento sofisticado, sino un plan sólido con cardio, fuerza y algo de potencia, más nutrición y hábitos que lo sostengan, y saber ajustarlo a síntomas, recuperación y circunstancias sin abandonar. · [FED, FIT, FERREL (and smart bby girls!!)](https://mail.google.com/mail/u/0/#all/1a1eb666e583bdf7)
 - **2026-11-13 · Dra. Vonda Wright** — Con Juliet Starrett (*Built to Move*): tres imprescindibles para un cuerpo «duradero»: fuerza, forma cardiovascular y movilidad. Las tres cuentan. · [The 3 Non-Negotiables for a Strong, Durable Body as You Age](https://mail.google.com/mail/u/0/#all/1a1d53c3968cecc5)
 - **2026-11-08 · FISSAC** — Entrevista al cardiólogo del deporte Aaron Baggish: el ejercicio es medicina, pero todavía no sabemos dosificarlo como un fármaco; cómo se adapta el corazón a las pruebas de resistencia. · [El corazón del deportista, lactato y un encuentro en Barcelona](https://mail.google.com/mail/u/0/#all/1a1bc52cba1116d5)

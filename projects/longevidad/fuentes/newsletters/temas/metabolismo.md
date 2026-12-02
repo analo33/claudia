@@ -4,10 +4,13 @@
 
 Qué entra: glucosa, insulina, grasa, composición corporal, GLP-1 para perder peso.
 
-120 ideas. La más reciente, del 2026-11-23.
+123 ideas. La más reciente, del 2026-11-27.
 
 ## 2026
 
+- **2026-11-27 · Dra. Vonda Wright** — Con Bill Campbell (Universidad del Sur de Florida): perder grasa sin perder músculo en la mediana edad se apoya en tres cosas: fuerza al menos dos veces por semana cerca de la fatiga («tu pesado es tu pesado»), proteína suficiente y sueño. · [How to Lose Fat Without Losing Muscle](https://mail.google.com/mail/u/0/#all/1a21da4e896bffb3)
+- **2026-11-27 · Dra. Vonda Wright** — Dormir poco puede frenar la pérdida de grasa aunque se coman las mismas calorías. · [How to Lose Fat Without Losing Muscle](https://mail.google.com/mail/u/0/#all/1a21da4e896bffb3)
+- **2026-11-27 · Dra. Vonda Wright** — Campbell plantea que en la perimenopausia quizá compense priorizar fuerza, constancia, sueño y sentirse bien, en vez de perseguir la pérdida de peso a toda costa. Mensaje muy alineado con el proyecto. · [How to Lose Fat Without Losing Muscle](https://mail.google.com/mail/u/0/#all/1a21da4e896bffb3)
 - **2026-11-23 · Longevity Daily** — Un mes sin alcohol bajó la resistencia a la insulina un 26 % y la tensión más de un 6 % (94 personas, Londres). · [Which 2 of these 10 habits should you start?](https://mail.google.com/mail/u/0/#all/1a2095b4048c77bf)
 - **2026-11-19 · Examine** — Almidón resistente: el almidón que no se digiere en el intestino delgado funciona como fibra prebiótica (alimenta la microbiota y aumenta el butirato). Está en legumbres, plátano verde, avena cruda y en patata, arroz o pasta cocidos y luego enfriados. · [When is starch more like fiber?](https://mail.google.com/mail/u/0/#all/1a1f4eafd44ba266)
 - **2026-11-19 · Examine** — Cocinar destruye el almidón resistente y enfriar lo recupera en parte (retrogradación): la pasta cocida, enfriada en la nevera y recalentada subió la glucosa un 40 % menos que la recién hecha (en diabetes tipo 1); con arroz blanco, un 30 % menos. Otras formas: hornear o tostar, avena remojada en frío. · [When is starch more like fiber?](https://mail.google.com/mail/u/0/#all/1a1f4eafd44ba266)

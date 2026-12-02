@@ -1112,3 +1112,10 @@ Sin contenido útil (confirmación de alta).
 - [cancer, fuerza-musculo] Cómo medir y ajustar la intensidad del entrenamiento de fuerza durante o tras un cáncer: la misma carga es una intensidad distinta para cada paciente.
 - [envejecimiento] Sanidad pública o privada: la evidencia muestra que el modelo tiene implicaciones para la salud, no solo para el bolsillo (Pedro L. Valenzuela).
 - [negocio] Organizan encuentros presenciales gratuitos con plazas limitadas (debate sobre dietas basadas en plantas en Barcelona).
+
+## 2026-11-29 · Clare Minahan, lactato exógeno y una noticia que llevábamos años esperando
+[Gmail](https://mail.google.com/mail/u/0/#all/1a22651f9859c412)
+- [menopausia, rendimiento] Entrevista a Clare Minahan (Universidad de Griffith, Instituto Australiano del Deporte), 25 años estudiando fisiología femenina: si hay que entrenar fuerza en la fase folicular y aflojar en la lútea y si los anticonceptivos afectan al rendimiento (el correo no da las respuestas).
+- [habitos, envejecimiento] Más del 40 % de las personas mayores son inactivas pese a la evidencia; una serie de artículos en *The Lancet Healthy Longevity* explica que no es solo cuestión de fuerza de voluntad (Pedro L. Valenzuela).
+- [rendimiento] Lactato exógeno como nuevo combustible para deportistas de resistencia, cuando ya no se pueden absorber más hidratos (Aitor Viribay); y el debate abierto sobre si la fatiga mental empeora el rendimiento físico (Darías Holgado).
+- [negocio] Lanzan app propia en iOS (Android en unos días) como nueva forma de consumir su contenido: un paso más en su escalera de producto.

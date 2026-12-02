@@ -4,10 +4,11 @@
 
 Qué entra: duración, horarios, calidad, recuperación.
 
-39 ideas. La más reciente, del 2026-11-23.
+40 ideas. La más reciente, del 2026-11-27.
 
 ## 2026
 
+- **2026-11-27 · Dra. Vonda Wright** — Dormir poco puede frenar la pérdida de grasa aunque se coman las mismas calorías. · [How to Lose Fat Without Losing Muscle](https://mail.google.com/mail/u/0/#all/1a21da4e896bffb3)
 - **2026-11-23 · Longevity Daily** — Dormir poco hace comer unas 385 kcal más al día (revisión de experimentos de sueño). · [Which 2 of these 10 habits should you start?](https://mail.google.com/mail/u/0/#all/1a2095b4048c77bf)
 - **2026-11-16 · Longevity Daily** — Estimulación del nervio vago por el oído: 72 adultos con insomnio crónico (mayoría mujeres) mejoraron el sueño el doble que con estimulación simulada durante 8 semanas, con efecto a los 3 meses (JAMA Netw Open 2024, un solo hospital). · [Sauna, red light, breathwork: which are worth it?](https://mail.google.com/mail/u/0/#all/1a1e54e71c9eb2a0)
 - **2026-11-13 · Longevity Daily** — Una app autoguiada de terapia cognitivo-conductual para el insomnio mejoró el insomnio a las 6 y a las 26 semanas. · [The 3 food swaps that matter most](https://mail.google.com/mail/u/0/#all/1a1d5dbe2eacd469)
